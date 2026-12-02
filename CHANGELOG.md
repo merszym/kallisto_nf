@@ -5,6 +5,8 @@ All notable changes to this project will be documented in this file.
 ## [v1.2]
 ### Reference genomes updates
 - Rhinocerotidae: Add Xiao-Le Lei et al. 2026 mtDNA genomes and update clade nomenclature
+- Equidae: Add 44ky old E. hydruntinus from Pan et al. 2022 and 3 ancient E.hemippus from Bennet et al. 2022
+- Equidae: Remove low-complexity region before creating kallisto-databases (mostly N in all sequences)
 
 ## [v1.1]
 
