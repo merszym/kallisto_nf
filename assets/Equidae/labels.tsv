@@ -1,11 +1,11 @@
 Name	Label	LabID	Species	Haplogroup	Description	Age	Location	Reference	
-MW846103.1	MW846103.1 | AV75 | Equus sp. (A1) | Alaska, USA ~16ky	AV75	Equus sp.	A1		~16ky	Alaska, USA	Vershinina et al., 2021	
-MW846127.1	MW846127.1 | AV160 | Equus sp. (A1) | Alaska, USA ~34ky	AV160	Equus sp.	A1		~34ky	Alaska, USA	Vershinina et al., 2021	
-MW846107.1	MW846107.1 | AV88 | Equus sp. (A1) | Alaska, USA ~27ky	AV88	Equus sp.	A1		~27ky	Alaska, USA	Vershinina et al., 2021	
-MW846114.1	MW846114.1 | AV109 | Equus sp. (A1) | Alaska, USA ~20ky	AV109	Equus sp.	A1		~20ky	Alaska, USA	Vershinina et al., 2021	
-MW846115.1	MW846115.1 | AV112 | Equus sp. (A1) | Alaska, USA ~20ky	AV112	Equus sp.	A1		~20ky	Alaska, USA	Vershinina et al., 2021	
-MW846106.1	MW846106.1 | AV83 | Equus sp. (A1) | Alaska, USA ~37ky	AV83	Equus sp.	A1		~37ky	Alaska, USA	Vershinina et al., 2021	
-MW846104.1	MW846104.1 | AV80 | Equus sp. (A1) | Alaska, USA ~24ky	AV80	Equus sp.	A1		~24ky	Alaska, USA	Vershinina et al., 2021	
+MW846103.1	MW846103.1 | AV75 | Equus sp. (A1) | Alaska, USA ~16ky	AV75	Equus sp.	A	A1	~16ky	Alaska, USA	Vershinina et al., 2021	
+MW846127.1	MW846127.1 | AV160 | Equus sp. (A1) | Alaska, USA ~34ky	AV160	Equus sp.	A	A1	~34ky	Alaska, USA	Vershinina et al., 2021	
+MW846107.1	MW846107.1 | AV88 | Equus sp. (A1) | Alaska, USA ~27ky	AV88	Equus sp.	A	A1	~27ky	Alaska, USA	Vershinina et al., 2021	
+MW846114.1	MW846114.1 | AV109 | Equus sp. (A1) | Alaska, USA ~20ky	AV109	Equus sp.	A	A1	~20ky	Alaska, USA	Vershinina et al., 2021	
+MW846115.1	MW846115.1 | AV112 | Equus sp. (A1) | Alaska, USA ~20ky	AV112	Equus sp.	A	A1	~20ky	Alaska, USA	Vershinina et al., 2021	
+MW846106.1	MW846106.1 | AV83 | Equus sp. (A1) | Alaska, USA ~37ky	AV83	Equus sp.	A	A1	~37ky	Alaska, USA	Vershinina et al., 2021	
+MW846104.1	MW846104.1 | AV80 | Equus sp. (A1) | Alaska, USA ~24ky	AV80	Equus sp.	A	A1	~24ky	Alaska, USA	Vershinina et al., 2021	
 KT757740.1	KT757740.1 | CGG10022 | Equus sp. (A) | Siberia, Russia ~42.5ky	CGG10022	Equus sp.	A		~42.5ky	Siberia, Russia	Orlando et al., 2013	
 KT757747.1	KT757747.1 | JW26/MS300 | Equus sp. (A) | Siberia, Russia ~20ky	JW26/MS300	Equus sp.	A		~20ky	Siberia, Russia	Orlando et al., 2013	
 KT757758.1	KT757758.1 | JW342/MS294 | Equus sp. (A) | Ural, Russia ~18ky	JW342/MS294	Equus sp.	A		~18ky	Ural, Russia	Vershinina et al., 2021	
@@ -15,15 +15,15 @@ MW846091.1	MW846091.1 | AV5 | Equus sp. (A) | Taimyr, Russia ~34ky	AV5	Equus sp.
 LoshN	LoshN | Equus sp. (A)		Equus sp.	A				Kusliy et al. 2026	
 KT757755.1	KT757755.1 | JW313/MS305 | Equus sp. (A) | Ural, Russia ~28ky	JW313/MS305	Equus sp.	A		~28ky	Ural, Russia	Orlando et al., 2013	
 MW846096.1	MW846096.1 | AV37 | Equus sp. (A) | Chukotka, Russia ~36ky	AV37	Equus sp.	A		~36ky	Chukotka, Russia	Vershinina et al., 2021	
-HQ439459.1	HQ439459.1 | Equus caballus (A) |  		Equus caballus	A					
-HQ439461.1	HQ439461.1 | Equus caballus (A) |  		Equus caballus	A					
+HQ439459.1	HQ439459.1 | Equus caballus (A) |  		Equus sp.	A	Equus caballus				
+HQ439461.1	HQ439461.1 | Equus caballus (A) |  		Equus sp.	A	Equus caballus				
 KT757742.1	KT757742.1 | CGG10026 | Equus sp. (A) | Taimyr, Russia ~27ky	CGG10026	Equus sp.	A		~27ky	Taimyr, Russia	Orlando et al., 2013	
 MW846092.1	MW846092.1 | AV6 | Equus sp. (A) | Taimyr, Russia ~29ky	AV6	Equus sp.	A		~29ky	Taimyr, Russia	Vershinina et al., 2021	
-HQ439447.1	HQ439447.1 | Equus caballus (A)		Equus caballus	A					
-HQ439450.1	HQ439450.1 | Equus caballus (A)		Equus caballus	A					
-HQ439455.1	HQ439455.1 | Equus caballus (A)		Equus caballus	A					
-MW846128.1	MW846128.1 | AV181 | Equus sp. (A2) | Alaska, USA ~43ky	AV181	Equus sp.	A2		~43ky	Alaska, USA	Vershinina et al., 2021	
-MW846119.1	MW846119.1 | AV122 | Equus sp. (A2) | Alaska, USA ~39ky	AV122	Equus sp.	A2		~39ky	Alaska, USA	Vershinina et al., 2021	
+HQ439447.1	HQ439447.1 | Equus caballus (A)		Equus sp.	A	Equus caballus				
+HQ439450.1	HQ439450.1 | Equus caballus (A)		Equus sp.	A	Equus caballus				
+HQ439455.1	HQ439455.1 | Equus caballus (A)		Equus sp.	A	Equus caballus				
+MW846128.1	MW846128.1 | AV181 | Equus sp. (A2) | Alaska, USA ~43ky	AV181	Equus sp.	A	A2	~43ky	Alaska, USA	Vershinina et al., 2021	
+MW846119.1	MW846119.1 | AV122 | Equus sp. (A2) | Alaska, USA ~39ky	AV122	Equus sp.	A	A2	~39ky	Alaska, USA	Vershinina et al., 2021	
 MW846094.1	MW846094.1 | AV34 | Equus sp. (A) | Yakutia, Russia 	AV34	Equus sp.	A			Yakutia, Russia	Vershinina et al., 2021	
 MW846097.1	MW846097.1 | AV38 | Equus sp. (A) | Chukotka, Russia 	AV38	Equus sp.	A			Chukotka, Russia	Vershinina et al., 2021	
 PX123152.1	PX123152.1 | SCEN001 | Equus sp. (A) | Schöningen, Germany ~300ky	SCEN001	Equus sp.	A		~300ky	Schöningen, Germany	This study	
@@ -56,16 +56,16 @@ MW846113.1	MW846113.1 | AV108 | Equus sp. (scotti) | Alaska, USA 	AV108	Equus sp
 MW846123.1	MW846123.1 | AV151 | Equus sp. (scotti) | Alaska, USA 	AV151	Equus sp.	scotti			Alaska, USA	Vershinina et al., 2021	
 KT757763.1	KT757763.1 | TC21 | Equus sp. (scotti) |  	TC21	Equus sp.	scotti					
 KT168323.2	KT168323.2 | PH-2017 | Equus sp. (scotti) | Yukon, Canada 	PH-2017	Equus sp.	scotti			Yukon, Canada	Heintzman,P.D., Kapp,J.D., Stiller,M. and Shapiro,B	
-ZDT7	ZDT7 | Equus ovodovi (B) ~40ky		Equus ovodovi	B		~40ky		https://doi.org/10.1371/journal.pone.0216883	
-ZDT4	ZDT4 | Equus ovodovi (B) ~30ky		Equus ovodovi	B		~30ky		https://doi.org/10.1371/journal.pone.0216883	
-Af2-4	Af2-4 | Equus ovodovi (B) | Afontova Gora II, Siberia, Russia ~13ky		Equus ovodovi	B		~13ky	Afontova Gora II, Siberia, Russia	Kusliy et al. 2026	
-Af2-2	Af2-2 | Equus ovodovi (B) | Afontova Gora II, Siberia, Russia ~13ky		Equus ovodovi	B		~13ky	Afontova Gora II, Siberia, Russia	Kusliy et al. 2026	
-OV-6	OV-6 | Equus ovodovi (B) | Shishkin log, Russia ~25ky		Equus ovodovi	B		~25ky	Shishkin log, Russia	Kusliy et al. 2026	
-Chel-1	Chel-1 | Equus ovodovi (B) | Chernousov log, Russia ~22ky		Equus ovodovi	B		~22ky	Chernousov log, Russia	Kusliy et al. 2026	
-Af2-1	Af2-1 | Equus ovodovi (B) | Afontova Gora II, Siberia, Russia ~13ky		Equus ovodovi	B		~13ky	Afontova Gora II, Siberia, Russia	Kusliy et al. 2026	
-OV-4	OV-4 | Equus ovodovi (B) | Shishkin log, Russia ~25ky		Equus ovodovi	B		~25ky	Shishkin log, Russia	Kusliy et al. 2026	
-KY114520.1	KY114520.1 | DC91 | Equus ovodovi (B) | Denisova Cave, Altai, Russia ~32ky	DC91	Equus ovodovi	B		~32ky	Denisova Cave, Altai, Russia	Druzhkova et al., 2017	
-NC_018783.1	NC_018783.1 | ACAD2304 | Equus ovodovi (B) | Proskuriakov Cave, Russia ~45ky	ACAD2304	Equus ovodovi	B		~45ky	Proskuriakov Cave, Russia	Vilstrup et al., 2013	
+ZDT7	ZDT7 | Equus ovodovi (B) ~40ky		Equus ovodovi		B	~40ky		https://doi.org/10.1371/journal.pone.0216883	
+ZDT4	ZDT4 | Equus ovodovi (B) ~30ky		Equus ovodovi		B	~30ky		https://doi.org/10.1371/journal.pone.0216883	
+Af2-4	Af2-4 | Equus ovodovi (B) | Afontova Gora II, Siberia, Russia ~13ky		Equus ovodovi		B	~13ky	Afontova Gora II, Siberia, Russia	Kusliy et al. 2026	
+Af2-2	Af2-2 | Equus ovodovi (B) | Afontova Gora II, Siberia, Russia ~13ky		Equus ovodovi		B	~13ky	Afontova Gora II, Siberia, Russia	Kusliy et al. 2026	
+OV-6	OV-6 | Equus ovodovi (B) | Shishkin log, Russia ~25ky		Equus ovodovi		B	~25ky	Shishkin log, Russia	Kusliy et al. 2026	
+Chel-1	Chel-1 | Equus ovodovi (B) | Chernousov log, Russia ~22ky		Equus ovodovi		B	~22ky	Chernousov log, Russia	Kusliy et al. 2026	
+Af2-1	Af2-1 | Equus ovodovi (B) | Afontova Gora II, Siberia, Russia ~13ky		Equus ovodovi		B	~13ky	Afontova Gora II, Siberia, Russia	Kusliy et al. 2026	
+OV-4	OV-4 | Equus ovodovi (B) | Shishkin log, Russia ~25ky		Equus ovodovi		B	~25ky	Shishkin log, Russia	Kusliy et al. 2026	
+KY114520.1	KY114520.1 | DC91 | Equus ovodovi (B) | Denisova Cave, Altai, Russia ~32ky	DC91	Equus ovodovi		B	~32ky	Denisova Cave, Altai, Russia	Druzhkova et al., 2017	
+NC_018783.1	NC_018783.1 | ACAD2304 | Equus ovodovi (B) | Proskuriakov Cave, Russia ~45ky	ACAD2304	Equus ovodovi		B	~45ky	Proskuriakov Cave, Russia	Vilstrup et al., 2013	
 JX312725.1	JX312725.1 | 6390 | Equus grevyi | Buffalo Springs, Kenya 	6390	Equus grevyi				Buffalo Springs, Kenya	Vilstrup et al., 2013	
 JX312722.2	JX312722.2 | G51 | Equus grevyi | Zoo  	G51	Equus grevyi				Zoo 	Vilstrup et al., 2013	
 JX312723.1	JX312723.1 | G42 | Equus grevyi | Zoo  	G42	Equus grevyi				Zoo 	Vilstrup et al., 2013	
@@ -90,8 +90,8 @@ Ba2-2343	Ba2-2343 | Equus hemionus hydruntinus | Emine-Bair-Khosar Cave, Ukraine
 MN990427.1	MN990427.1 | Equus hemionus hemippus	Hm1864	Equus hemionus	hemippus	Asian Wild Ass			https://doi.org/10.1126/sciadv.abm0218	Bennet et al. 2022
 OK393913.1	OK393913.1 | Equus hemionus hemippus	Hm1892	Equus hemionus	hemippus	Asian Wild Ass			https://doi.org/10.1126/sciadv.abm0218	Bennet et al. 2022
 OK393914.1	OK393914.1 | Equus hemionus hemippus	GT64	Equus hemionus	hemippus	Asian Wild Ass	~9ky	Göbekli Tepe, Turkey	https://doi.org/10.1126/sciadv.abm0218	Bennet et al. 2022
-NC_001788.1	NC_001788.1 | Equus asinus		Equus asinus	asinus	African Wild Ass			Xu et al., 1996	
-AP012271.1	AP012271.1 | Equus asinus		Equus asinus	somalicus	African Wild Ass			Goto et al. 2011	
+NC_001788.1	NC_001788.1 | Equus asinus		Equus asinus		asinus			Xu et al., 1996	
+AP012271.1	AP012271.1 | Equus asinus		Equus asinus		somalicus			Goto et al. 2011	
 JX312727.2	JX312727.2 | MS272 | Haringtonhippus francisci | Quartz Creek, Yukon, Canada 	MS272	Haringtonhippus francisci				Quartz Creek, Yukon, Canada	Vilstrup et al., 2013	
 KT168319.2	KT168319.2 | PH021 | Haringtonhippus francisci | Yukon, Canada 	PH021	Haringtonhippus francisci				Yukon, Canada	Heintzman,P.D., Kapp,J.D., Stiller,M. and Shapiro,B	
 KT168328.2	KT168328.2 | MS341 | Haringtonhippus francisci | Yukon, Canada 	MS341	Haringtonhippus francisci				Yukon, Canada	Heintzman,P.D., Kapp,J.D., Stiller,M. and Shapiro,B	
