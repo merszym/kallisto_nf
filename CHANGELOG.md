@@ -8,6 +8,12 @@ All notable changes to this project will be documented in this file.
 - Equidae: Add 44ky old E. hydruntinus from Pan et al. 2022 and 3 ancient E.hemippus from Bennet et al. 2022
 - Equidae: Remove low-complexity region before creating kallisto-databases (mostly N in all sequences)
 
+### Removed low-complexity regions
+- Equidae:
+    - repeat_region 16089..16324 based on E. hemionus (OK393914.1)
+- Ursidae
+    - repeat_region 172..822 in U. thibetanus (NC_009331.1)
+
 ## [v1.1]
 
 ### Updated Workflow
