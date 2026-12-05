@@ -1,161 +1,160 @@
-Name	Lab No	Label	Species	Subspecies	Haplogroup	Description	Age	Location	Reference	DataSource
-JN389444.1		JN389444.1 | Cervus nippon kopschi | China	Cervus nippon	kopschi				China	The complete mitochondrial genome of the Chinese Sika deer (Cervus nippon), and Phylogenetic analysis among Cervidae, Moschidae and Bovidae	NCBI
-NC_016178.1		NC_016178.1 | Cervus nippon kopschi | China	Cervus nippon	kopschi				China	The complete mitochondrial genome of sika deer Cervus nippon (Cetartiodactyla: Cervinae) South Anhui population	NCBI
-NC_018595.1		NC_018595.1 | Cervus nippon sichuanicus | China	Cervus nippon	sichuanicus				China	The complete mitochondrial genome of the Chinese Sika deer (Cervus nippon), and Phylogenetic analysis among Cervidae, Moschidae and Bovidae	NCBI
-EF058308.1		EF058308.1 | Cervus nippon taiouanus | Taiwan	Cervus nippon	taiouanus				Taiwan	The complete sequence of mitochondrial genome of Cervus nippon taiouanus (Formosan sika deer)	NCBI
-NC_008462.1		NC_008462.1 | Cervus nippon taiouanus | Taiwan	Cervus nippon	taiouanus				Taiwan		NCBI
-NC_013834.1		NC_013834.1 | Cervus nippon hortulorum | China	Cervus nippon	hortulorum				China	Molecular phylogeny of Cervus nippon and Cervus elaphus based on the complete sequence of mitochondrial genome	NCBI
-HQ191428.1		HQ191428.1 | Cervus nippon hortulorum | China	Cervus nippon	hortulorum				China	The complete sequence of mitochondrial genome of Cervus nippon hortulorum	NCBI
-KX689229.1		KX689229.1 | Cervus nippon hortulorum | China	Cervus nippon	hortulorum				China	Characterization of the Complete Mitochondrial Genome Sequence of the Dong Feng Cervus nippon and Its Phylogenetic Analysis	NCBI
-KR868807.1		KR868807.1 | Cervus nippon hortulorum | China	Cervus nippon	hortulorum				China	The complete mitochondrial genome sequence of northeastern sika deer Cervus Nippon hortulorum	NCBI
-NC_006973.1		NC_006973.1 | Cervus nippon yesoensis | Japan	Cervus nippon	yesoensis				Japan	The complete nucleotide sequence of mitochondrial genome in the Japanese Sika deer (Cervus nippon), and a phylogenetic analysis between Cervidae and Bovidae	NCBI
-NC_006993.1		NC_006993.1 | Cervus nippon centralis | Japan	Cervus nippon	centralis				Japan	The complete nucleotide sequence of mitochondrial genome in the Japanese Sika deer (Cervus nippon), and a phylogenetic analysis between Cervidae and Bovidae	NCBI
-NC_007179.1		NC_007179.1 | Cervus nippon yakushimae | Japan	Cervus nippon	yakushimae				Japan	The complete nucleotide sequence of mitochondrial genome in the Japanese Sika deer (Cervus nippon), and a phylogenetic analysis between Cervidae and Bovidae	NCBI
-OL679924.1	XAN1	OL679924.1 | XAN1 | Cervus canadensis xanthopygus (Clade 1) | Russia	Cervus canadensis	xanthopygus	Clade 1			Russia	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL884451.1	CADG481	OL884451.1 | CADG481 | Cervus canadensis xanthopygus (Clade 1) | China >43ky	Cervus canadensis	xanthopygus	Clade 1		>43ky	China	https://www.sciencedirect.com/science/article/pii/S0277379122005558	NCBI
-OL884452.1	CADG531	OL884452.1 | CADG531 | Cervus canadensis xanthopygus (Clade 1) | China 17ky	Cervus canadensis	xanthopygus	Clade 1		17ky	China	https://www.sciencedirect.com/science/article/pii/S0277379122005558	NCBI
-OL884453.1	CADG542	OL884453.1 | CADG542 | Cervus canadensis xanthopygus (Clade 1) | China 15ky	Cervus canadensis	xanthopygus	Clade 1		15ky	China	https://www.sciencedirect.com/science/article/pii/S0277379122005558	NCBI
-OL884454.1	CADG831	OL884454.1 | CADG831 | Cervus canadensis xanthopygus (Clade 1) | China	Cervus canadensis	xanthopygus	Clade 1			China	https://www.sciencedirect.com/science/article/pii/S0277379122005558	NCBI
-NC_013836.1		NC_013836.1 | Cervus canadensis xanthopygus (Clade 1)	Cervus canadensis	xanthopygus	Clade 1					NCBI
-KJ025072.1		KJ025072.1 | Cervus canadensis songaricus (Clade 2)	Cervus canadensis	songaricus	Clade 2				Complete mitochondrial genome of Cervus elaphus songaricus (Cetartiodactyla: Cervinae) and a phylogenetic analysis with related species	NCBI
-NC_014703.1		NC_014703.1 | Cervus canadensis songaricus (Clade 2)	Cervus canadensis	songaricus	Clade 2					NCBI
-OL884455.1	CADG64	OL884455.1 | CADG64 | Cervus canadensis songaricus (Clade 2) | China >43ky	Cervus canadensis	songaricus	Clade 2		>43ky	China	https://www.sciencedirect.com/science/article/pii/S0277379122005558	NCBI
-A50885_SP11521		A50885_SP11521 | Cervus canadensis songaricus (Clade 2) | Russia ~47ky	Cervus canadensis	songaricus	Clade 2		~47ky	Russia	10.1038/s41586-023-06035-2	Author
-A50881_SP11516		A50881_SP11516 | Cervus canadensis songaricus (Clade 2) | Russia ~2ky	Cervus canadensis	songaricus	Clade 2		~2ky	Russia	10.1038/s41586-023-06035-2	Author
-NC_039923.1		NC_039923.1 | Cervus canadensis kansuensis (Clade 2)	Cervus canadensis	kansuensis	Clade 2					NCBI
-KP172593.1		KP172593.1 | Cervus canadensis alashanicus (Clade 3) | China	Cervus canadensis	alashanicus	Clade 3			China		NCBI
-KU942399.1		KU942399.1 | Cervus canadensis alashanicus (Clade 3) | China	Cervus canadensis	alashanicus	Clade 3			China		NCBI
-OP764651.1	YC1	OP764651.1 | YC1 | Cervus canadensis alashanicus (Clade 3) | China	Cervus canadensis	alashanicus	Clade 3			China	https://www.sciencedirect.com/science/article/pii/S0277379122005558	NCBI
-MT784751.1	CADG522	MT784751.1 | CADG522 | Cervus canadensis alashanicus (Clade 3) | China ~4ky	Cervus canadensis	alashanicus	Clade 3		~4ky	China		NCBI
-MT784752.1	CADG527	MT784752.1 | CADG527 | Cervus canadensis alashanicus (Clade 3) | China ~5ky	Cervus canadensis	alashanicus	Clade 3		~5ky	China		NCBI
-PP191140.1	BWJT06S	PP191140.1 | BWJT06S | Cervus canadensis alashanicus (Clade 3) | China	Cervus canadensis	alashanicus	Clade 3			China		NCBI
-PP191141.1	BWJT07S	PP191141.1 | BWJT07S | Cervus canadensis alashanicus (Clade 3) | China	Cervus canadensis	alashanicus	Clade 3			China		NCBI
-PP191142.1	BWJT08S	PP191142.1 | BWJT08S | Cervus canadensis alashanicus (Clade 3) | China	Cervus canadensis	alashanicus	Clade 3			China		NCBI
-NC_050863.1		NC_050863.1 | Cervus canadensis nannodes (Clade 4) | South Korea	Cervus canadensis	nannodes	Clade 4			South Korea		NCBI
-CM033226.1	Bull #8	CM033226.1 | Bull #8 | Cervus canadensis (Clade 4) | USA	Cervus canadensis		Clade 4			USA		NCBI
-OL679923.1	SIB1	OL679923.1 | SIB1 | Cervus canadensis sibiricus (Clade 4) | Russa	Cervus canadensis	sibiricus	Clade 4			Russa	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-A50882_SP11517		A50882_SP11517 | Cervus canadensis sibiricus (Clade 4) | Russia ~12ky	Cervus canadensis	sibiricus	Clade 4		~12ky	Russia	10.1038/s41586-023-06035-2	Author
-A50880_SP11515		A50880_SP11515 | Cervus canadensis sibiricus (Clade 4) | Russia ~0.3ky	Cervus canadensis	sibiricus	Clade 4		~0.3ky	Russia	10.1038/s41586-023-06035-2	Author
-JN632690.1		JN632690.1 | Cervus albirostris	Cervus albirostris							NCBI
-MF966595.1		MF966595.1 | Cervus albirostris	Cervus albirostris							NCBI
-MF872248.1	ZMUC5	MF872248.1 | ZMUC5 | Cervus elaphus (A) | Denmark ~9.5ky	Cervus elaphus		A		~9.5ky	Denmark	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-OL679912.1	WEST1	OL679912.1 | WEST1 | Cervus elaphus (A) | Poland	Cervus elaphus		A			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-NC_007704.1		NC_007704.1 | Cervus elaphus (A) | New Zealand	Cervus elaphus		A			New Zealand		NCBI
-OL679913.1	WEST2	OL679913.1 | WEST2 | Cervus elaphus (A) | Poland	Cervus elaphus		A			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679914.1	WEST3	OL679914.1 | WEST3 | Cervus elaphus (A) | Poland	Cervus elaphus		A			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679915.1	WEST4	OL679915.1 | WEST4 | Cervus elaphus (A) | Poland	Cervus elaphus		A			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-MF872247.1	ZMUC2	MF872247.1 | ZMUC2 | Cervus elaphus (A) | Denmark ~4ky	Cervus elaphus		A		~4ky	Denmark	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-KX449334.1		KX449334.1 | Cervus elaphus macneilli (A) | China	Cervus elaphus	macneilli	A			China		NCBI
-MF872239.1	CGG-1-014525	MF872239.1 | CGG-1-014525 | Cervus elaphus (A) | Linares, Spain >38ky	Cervus elaphus		A		>38ky	Linares, Spain	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-MF872244.1	CGG-1-014526	MF872244.1 | CGG-1-014526 | Cervus elaphus (A) | Linares, Spain >38ky	Cervus elaphus		A		>38ky	Linares, Spain	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-MF872238.1	CGG-1-014530	MF872238.1 | CGG-1-014530 | Cervus elaphus (A) | Linares, Spain >38ky	Cervus elaphus		A		>38ky	Linares, Spain	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-MF872243.1	CGG-1-014537	MF872243.1 | CGG-1-014537 | Cervus elaphus (A) | Linares, Spain >38ky	Cervus elaphus		A		>38ky	Linares, Spain	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-MF872249.1	CGG-1-014538	MF872249.1 | CGG-1-014538 | Cervus elaphus (A) | Linares, Spain >38ky	Cervus elaphus		A		>38ky	Linares, Spain	onlinelibrary.wiley.com/doi/full/10.1002/ece3.3553	NCBI
-KT290948.1		KT290948.1 | Cervus elaphus hippelaphus (C) | Hungary	Cervus elaphus	hippelaphus	C			Hungary		NCBI
-OL679916.1	EAST1	OL679916.1 | EAST1 | Cervus elaphus (C) | Poland	Cervus elaphus		C			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679917.1	EAST2	OL679917.1 | EAST2 | Cervus elaphus (C) | Poland	Cervus elaphus		C			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679918.1	EAST3	OL679918.1 | EAST3 | Cervus elaphus (C) | Poland	Cervus elaphus		C			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679919.1	MAR1	OL679919.1 | MAR1 | Cervus elaphus maral (E) | Iran	Cervus elaphus	maral	E			Iran	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679920.1	MES1	OL679920.1 | MES1 | Cervus elaphus (D) | Poland	Cervus elaphus		D			Poland	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679921.1	MES2	OL679921.1 | MES2 | Cervus elaphus (D) | Italy	Cervus elaphus		D			Italy	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-OL679922.1	TUN1	OL679922.1 | TUN1 | Cervus elaphus (B) | Tunesia	Cervus elaphus		B			Tunesia	https://www.nature.com/articles/s41598-022-20763-x	NCBI
-NC_013840.1		NC_013840.1 | Cervus hanglu yarkandensis	Cervus hanglu	yarkandensis						NCBI
-NC_031835.1		NC_031835.1 | Rusa unicolor	Rusa unicolor							NCBI
-KY946815.1		KY946815.1 | Rusa unicolor hainana	Rusa unicolor	hainana						NCBI
-NC_008414.1		NC_008414.1 | Rusa unicolor swinhoei	Rusa unicolor	swinhoei						NCBI
-JN632699.1		JN632699.1 | Rusa timorensis	Rusa timorensis							NCBI
-JN632698.1		JN632698.1 | Rusa alfredi	Rusa alfredi							NCBI
-JN632632.1		JN632632.1 | Elaphurus davidianus	Elaphurus davidianus							NCBI
-NC_014701.1		NC_014701.1 | Panolia eldi	Panolia eldi							NCBI
-KU133959.1		KU133959.1 | Panolia eldi	Panolia eldi							NCBI
-JN632629.1		JN632629.1 | Dama dama	Dama dama							NCBI
-JN632630.1		JN632630.1 | Dama mesopotamica	Dama mesopotamica							NCBI
-MW802562.1		MW802562.1 | Megaloceros giganteus (Clade 1) | Goyet, Belgium ~35ky	Megaloceros giganteus		Clade 1	OxA-11784	~35ky	Goyet, Belgium		NCBI
-MW802543.1		MW802543.1 | Megaloceros giganteus (Clade 1) | Russia ~57ky	Megaloceros giganteus		Clade 1	OxA-19513	~57ky	Russia		NCBI
-MW802571.1		MW802571.1 | Megaloceros giganteus (Clade 2) | France ~51ky	Megaloceros giganteus		Clade 2	OxA-23086	~51ky	France		NCBI
-MW802545.1		MW802545.1 | Megaloceros giganteus (Clade 2) | Poland ~50ky	Megaloceros giganteus		Clade 2	OxA-11099	~50ky	Poland		NCBI
-MW802575.1		MW802575.1 | Megaloceros giganteus (Clade 3) | Austria ~48ky	Megaloceros giganteus		Clade 3	OxA-10677	~48ky	Austria		NCBI
-MW802566.1		MW802566.1 | Megaloceros giganteus (Clade 3) | Russia ~52ky	Megaloceros giganteus		Clade 3	OxA-19683	~52ky	Russia		NCBI
-MW802574.1		MW802574.1 | Megaloceros giganteus (Clade 4) | Shulgovka, Ukraine ~27ky	Megaloceros giganteus		Clade 4	OxA-19655	~27ky	Shulgovka, Ukraine		NCBI
-MW802569.1		MW802569.1 | Megaloceros giganteus (Clade 4) | Fladmosen, Denmark ~13ky	Megaloceros giganteus		Clade 4	K-5657	~13ky	Fladmosen, Denmark		NCBI
-MW802546.1		MW802546.1 | Megaloceros giganteus (Clade 5) | France ~44ky	Megaloceros giganteus		Clade 5	OxA-23085	~44ky	France		NCBI
-MW802573.1		MW802573.1 | Megaloceros giganteus (Clade 5) | Isle of Man ~14ky	Megaloceros giganteus		Clade 5	OxA-34329	~14ky	Isle of Man		NCBI
-MW802572.1		MW802572.1 | Megaloceros giganteus (Clade 5) | Denmark ~14ky	Megaloceros giganteus		Clade 5	OxA-10236	~14ky	Denmark		NCBI
-MW802558.1		MW802558.1 | Megaloceros giganteus (Clade 5) | Ireland ~13ky	Megaloceros giganteus		Clade 5		~13ky	Ireland		NCBI
-MW802553.1		MW802553.1 | Megaloceros giganteus (Clade 5) | Russia ~7ky	Megaloceros giganteus		Clade 5	OxA-13015	~7ky	Russia		NCBI
-MG788693.1		MG788693.1 | Rucervus duvauceli	Rucervus duvauceli							NCBI
-JN632696.1		JN632696.1 | Rucervus duvauceli	Rucervus duvauceli							NCBI
-JN632599.1		JN632599.1 | Axis axis	Axis axis							NCBI
-JN632600.1		JN632600.1 | Axis porcinus	Axis porcinus							NCBI
-NC_008749.1		NC_008749.1 | Elaphodus cephalophus	Elaphodus cephalophus							NCBI
-NC_004577.1		NC_004577.1 | Muntiacus crinifrons	Muntiacus crinifrons							NCBI
-NC_004563.1		NC_004563.1 | Muntiacus muntjak	Muntiacus muntjak							NCBI
-NC_004069.1		NC_004069.1 | Muntiacus reevesi	Muntiacus reevesi							NCBI
-NC_008491.1		NC_008491.1 | Muntiacus reevesi micrurus	Muntiacus reevesi	micrurus						NCBI
-NC_011821.1		NC_011821.1 | Hydropotes inermis	Hydropotes inermis							NCBI
-JX254914.1		JX254914.1 | Hydropotes inermis argyroptus	Hydropotes inermis	argyroptus						NCBI
-KJ681480.1	Cc1	KJ681480.1 | Cc1 | Capreolus capreolus (C1) | Poland	Capreolus capreolus		C1			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681481.1	Cc2	KJ681481.1 | Cc2 | Capreolus capreolus (C1) | Poland	Capreolus capreolus		C1			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681482.1	Cc3	KJ681482.1 | Cc3 | Capreolus capreolus (C1) | Poland	Capreolus capreolus		C1			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-NC_020684.1	CYTO	NC_020684.1 | CYTO | Capreolus capreolus (C2)	Capreolus capreolus		C2				Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes	NCBI
-KJ681486.1	Cc7	KJ681486.1 | Cc7 | Capreolus capreolus (C2) | Poland	Capreolus capreolus		C2			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681485.1	Cc6	KJ681485.1 | Cc6 | Capreolus capreolus (C2) | Poland	Capreolus capreolus		C2			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681483.1	Cc4	KJ681483.1 | Cc4 | Capreolus capreolus (C3) | Poland	Capreolus capreolus		C3			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681484.1	Cc5	KJ681484.1 | Cc5 | Capreolus capreolus (C3) | Poland	Capreolus capreolus		C3			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-NC_025271.1	Cp5	NC_025271.1 | Cp5 | Capreolus pyrargus (P1) | Russia	Capreolus pyrargus		P1			Russia	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681490.1	Cp3	KJ681490.1 | Cp3 | Capreolus pyrargus (P1) | Poland	Capreolus pyrargus		P1			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681488.1	Cp1	KJ681488.1 | Cp1 | Capreolus pyrargus (P1) | Poland	Capreolus pyrargus		P1			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681493.1	Cp6	KJ681493.1 | Cp6 | Capreolus pyrargus (P1) | Russia	Capreolus pyrargus		P1			Russia	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-PP068269.1	NJ26S	PP068269.1 | NJ26S | Capreolus pyrargus (P1) | China ~3ky	Capreolus pyrargus		P1		~3ky	China	The ancient mitochondrial genome of a Siberian roe deer (Capreolus pygargus) from Jartai Pass Site in Xinjiang, China, and its phylogenetic relationships	NCBI
-MK795818.1		MK795818.1 | Capreolus pyrargus (P2) | China	Capreolus pyrargus		P2			China	Complete mitochondrial genome of Capreolus pygargus (Cervidae: Capreolinae), a protected and threatened species in China	NCBI
-OK041027.1	CADG626	OK041027.1 | CADG626 | Capreolus pyrargus (P2) | China ~7ky	Capreolus pyrargus		P2		~7ky	China	Ancient Mitogenomes Suggest Stable Mitochondrial Clades of the Siberian Roe Deer	NCBI
-OK041025.1	CADG573	OK041025.1 | CADG573 | Capreolus pyrargus (P2) | China ~9.5ky	Capreolus pyrargus		P2		~9.5ky	China	Ancient Mitogenomes Suggest Stable Mitochondrial Clades of the Siberian Roe Deer	NCBI
-MN485773.1		MN485773.1 | Capreolus pyrargus (P2) | China	Capreolus pyrargus		P2			China	-	NCBI
-OK323229.1	CADG842	OK323229.1 | CADG842 | Capreolus pyrargus (P3) | China ~9ky	Capreolus pyrargus		P3		~9ky	China	Ancient Mitogenomes Suggest Stable Mitochondrial Clades of the Siberian Roe Deer	NCBI
-KJ681494.1		KJ681494.1 | Capreolus pyrargus (P3) | Russia	Capreolus pyrargus		P3			Russia	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-KJ681491.1	Cp4	KJ681491.1 | Cp4 | Capreolus pyrargus (P3) | Poland	Capreolus pyrargus		P3			Poland	Evolutionary neutrality of mtDNA introgression: evidence from complete mitogenome analysis in roe deer	NCBI
-OK041026.1	CADG580	OK041026.1 | CADG580 | Capreolus pyrargus (P3) | China ~11ky	Capreolus pyrargus		P3		~11ky	China	Ancient Mitogenomes Suggest Stable Mitochondrial Clades of the Siberian Roe Deer	NCBI
-SB_B20a		SB_B20a | Rangifer tarandus platyrhynchus (BEL) | Svalbard, Norway ~2.5ky	Rangifer tarandus	platyrhynchus	BEL		~2.5ky	Svalbard, Norway	Kellner et al. 2023	Download
-SB_MLM80		SB_MLM80 | Rangifer tarandus platyrhynchus (BEL) | Svalbard, Norway ~4ky	Rangifer tarandus	platyrhynchus	BEL		~4ky	Svalbard, Norway	Kellner et al. 2023	Download
-SB_R20		SB_R20 | Rangifer tarandus platyrhynchus (BEL) | Svalbard, Norway ~0.5ky	Rangifer tarandus	platyrhynchus	BEL		~0.5ky	Svalbard, Norway	Kellner et al. 2023	Download
-NVZ_T_2602		NVZ_T_2602 | Rangifer tarandus (BEL) | Russia	Rangifer tarandus		BEL			Russia	https://www.nature.com/articles/s41598-024-54296-2	Download
-FJL_FJL1a		FJL_FJL1a | Rangifer tarandus (BEL) | Russia ~3ky	Rangifer tarandus		BEL		~3ky	Russia	https://www.nature.com/articles/s41598-024-54296-2	Download
-FJL_FJL3		FJL_FJL3 | Rangifer tarandus (BEL) | Russia ~5ky	Rangifer tarandus		BEL		~5ky	Russia	https://www.nature.com/articles/s41598-024-54296-2	Download
-C_25		C_25 | Rangifer tarandus caribou (BEL) | Canada	Rangifer tarandus	caribou	BEL			Canada	Taylor et al. 2020	Download
-F_Re7573		F_Re7573 | Rangifer tarandus (BEL) | Finland	Rangifer tarandus		BEL			Finland	https://www.nature.com/articles/s41598-024-54296-2	Download
-C_27		C_27 | Rangifer tarandus pearyi (BEL) | Canada	Rangifer tarandus	pearyi	BEL			Canada	Taylor et al. 2020	Download
-EG_HOC#5		EG_HOC#5 | Rangifer tarandus groenlandicus (BEL) | Greenland	Rangifer tarandus	groenlandicus	BEL			Greenland	https://www.nature.com/articles/s41598-024-54296-2	Download
-C_21		C_21 | Rangifer tarandus caribou (BEL) | Canada	Rangifer tarandus	caribou	BEL			Canada	Taylor et al. 2020	Download
-R_Re6847		R_Re6847 | Rangifer tarandus (BEL) | Taimyr, Russia	Rangifer tarandus		BEL			Taimyr, Russia	Dussex et al. 2023	Download
-S_Rt026		S_Rt026 | Rangifer tarandus fennicus (BEL) | Sweden	Rangifer tarandus	fennicus	BEL			Sweden	https://www.nature.com/articles/s41598-024-54296-2	Download
-NC_007703.1		NC_007703.1 | Rangifer tarandus (BEL)	Rangifer tarandus		BEL					Download
-WG_41667		WG_41667 | Rangifer tarandus groenlandicus (BEL) | Greenland	Rangifer tarandus	groenlandicus	BEL			Greenland	Taylor et al. 2020	Download
-KM506758.1		KM506758.1 | Rangifer tarandus phylarcus (BEL)	Rangifer tarandus	phylarcus	BEL					Download
-FJL_FJL1b		FJL_FJL1b | Rangifer tarandus (BEL) | Russia ~4ky	Rangifer tarandus		BEL		~4ky	Russia	https://www.nature.com/articles/s41598-024-54296-2	Download
-C_10		C_10 | Rangifer tarandus caribou (BEL) | Canada	Rangifer tarandus	caribou	BEL			Canada	Taylor et al. 2020	Download
-N_Re4581		N_Re4581 | Rangifer tarandus tarandus (BEL) | Norway	Rangifer tarandus	tarandus	BEL			Norway	https://www.nature.com/articles/s41598-024-54296-2	Download
-N_Re5052		N_Re5052 | Rangifer tarandus tarandus (BEL) | Norway	Rangifer tarandus	tarandus	BEL			Norway	https://www.nature.com/articles/s41598-024-54296-2	Download
-S_Rt017		S_Rt017 | Rangifer tarandus tarandus (BEL) | Sweden	Rangifer tarandus	tarandus	BEL			Sweden	https://www.nature.com/articles/s41598-024-54296-2	Download
-S_Rt020		S_Rt020 | Rangifer tarandus tarandus (BEL) | Sweden	Rangifer tarandus	tarandus	BEL			Sweden	https://www.nature.com/articles/s41598-024-54296-2	Download
-R_Re6807		R_Re6807 | Rangifer tarandus (BEL) | Taimyr, Russia	Rangifer tarandus		BEL			Taimyr, Russia	https://www.nature.com/articles/s41598-024-54296-2	Download
-C_1		C_1 | Rangifer tarandus grantii (BEL) | Canada	Rangifer tarandus	grantii	BEL			Canada	Taylor et al. 2020	Download
-C_2		C_2 | Rangifer tarandus grantii (BEL) | Canada	Rangifer tarandus	grantii	BEL			Canada	Taylor et al. 2020	Download
-C_3		C_3 | Rangifer tarandus groenlandicus (BEL) | Canada	Rangifer tarandus	groenlandicus	BEL			Canada	Taylor et al. 2020	Download
-C_12		C_12 | Rangifer tarandus caribou (NAL) | Canada	Rangifer tarandus	caribou	NAL			Canada	Taylor et al. 2020	Download
-C_13		C_13 | Rangifer tarandus caribou (NAL) | Canada	Rangifer tarandus	caribou	NAL			Canada	Taylor et al. 2020	Download
-C_14		C_14 | Rangifer tarandus caribou (NAL) | Canada	Rangifer tarandus	caribou	NAL			Canada	Taylor et al. 2020	Download
-C_15		C_15 | Rangifer tarandus caribou (NAL) | Canada	Rangifer tarandus	caribou	NAL			Canada	Taylor et al. 2020	Download
-C_16		C_16 | Rangifer tarandus caribou (NAL) | Canada	Rangifer tarandus	caribou	NAL			Canada	Taylor et al. 2020	Download
-JN632658.1		JN632658.1 | Mazama gouazoubira	Mazama gouazoubira							NCBI
-JN632681.1		JN632681.1 | Ozotoceros bezoarticus	Ozotoceros bezoarticus							NCBI
-JN632659.1		JN632659.1 | Mazama nemorivaga	Mazama nemorivaga							NCBI
-JN632692.1		JN632692.1 | Pudu puda	Pudu puda							NCBI
-JN632603.1		JN632603.1 | Blastocerus dichotomus	Blastocerus dichotomus							NCBI
-JN632661.1		JN632661.1 | Mazama rufina	Mazama rufina							NCBI
-JN632691.1		JN632691.1 | Pudu mephistophiles	Pudu mephistophiles							NCBI
-JN632670.1		JN632670.1 | Odocoileus hemionus	Odocoileus hemionus							NCBI
-JN632656.1		JN632656.1 | Mazama americana	Mazama americana							NCBI
-NC_015247.1		NC_015247.1 | Odocoileus virginianus	Odocoileus virginianus							NCBI
-JN632595.1		JN632595.1 | Alces alces	Alces alces							NCBI
-KP405229.1		KP405229.1 | Alces alces cameloides	Alces alces	cameloides						NCBI
-AF492351.1		AF492351.1 | Bos taurus	Bos taurus			Outgroup				NCBI
+Name	LabID	Label	Group	Species	Subspecies	Haplogroup	Description	Age	Location	Reference	DataSource
+JN389444.1		JN389444.1 | Cervus nippon kopschi | China		Cervus nippon	kopschi				China	10.1080/00222933.2012.693959 (Yang et al. 2016)	NCBI
+NC_016178.1		NC_016178.1 | Cervus nippon kopschi | China		Cervus nippon	kopschi				China	10.3109/19401736.2013.784748 (Pan et al. 2013)	NCBI
+NC_018595.1		NC_018595.1 | Cervus nippon sichuanicus | China		Cervus nippon	sichuanicus				China	10.1080/00222933.2012.693959 (Yang et al. 2016)	NCBI
+EF058308.1		EF058308.1 | Cervus nippon taiouanus | Taiwan		Cervus nippon	taiouanus				Taiwan	unpublished	NCBI
+NC_008462.1		NC_008462.1 | Cervus nippon taiouanus | Taiwan		Cervus nippon	taiouanus				Taiwan	unpublished	NCBI
+NC_013834.1		NC_013834.1 | Cervus nippon hortulorum | China		Cervus nippon	hortulorum				China	unpublished	NCBI
+HQ191428.1		HQ191428.1 | Cervus nippon hortulorum | China		Cervus nippon	hortulorum				China	unpublished	NCBI
+KX689229.1		KX689229.1 | Cervus nippon hortulorum | China		Cervus nippon	hortulorum				China	unpublished	NCBI
+KR868807.1		KR868807.1 | Cervus nippon hortulorum | China		Cervus nippon	hortulorum				China	unpublished	NCBI
+NC_006973.1		NC_006973.1 | Cervus nippon yesoensis | Japan		Cervus nippon	yesoensis				Japan	10.1016/j.smallrumres.2005.12.002 (Wada et al. 2007)	NCBI
+NC_006993.1		NC_006993.1 | Cervus nippon centralis | Japan		Cervus nippon	centralis				Japan	10.1016/j.smallrumres.2005.12.002 (Wada et al. 2007)	NCBI
+NC_007179.1		NC_007179.1 | Cervus nippon yakushimae | Japan		Cervus nippon	yakushimae				Japan	10.1016/j.smallrumres.2005.12.002 (Wada et al. 2007)	NCBI
+OL679924.1	XAN1	OL679924.1 | XAN1 | Cervus canadensis xanthopygus (Clade 1) | Russia		Cervus canadensis	xanthopygus	Clade 1			Russia	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL884451.1	CADG481	OL884451.1 | CADG481 | Cervus canadensis xanthopygus (Clade 1) | China >43ky		Cervus canadensis	xanthopygus	Clade 1		>43ky	China	10.1016/j.quascirev.2022.107924 (Xiao et al. 2023)	NCBI
+OL884452.1	CADG531	OL884452.1 | CADG531 | Cervus canadensis xanthopygus (Clade 1) | China 17ky		Cervus canadensis	xanthopygus	Clade 1		17ky	China	10.1016/j.quascirev.2022.107924 (Xiao et al. 2023)	NCBI
+OL884453.1	CADG542	OL884453.1 | CADG542 | Cervus canadensis xanthopygus (Clade 1) | China 15ky		Cervus canadensis	xanthopygus	Clade 1		15ky	China	10.1016/j.quascirev.2022.107924 (Xiao et al. 2023)	NCBI
+OL884454.1	CADG831	OL884454.1 | CADG831 | Cervus canadensis xanthopygus (Clade 1) | China		Cervus canadensis	xanthopygus	Clade 1			China	10.1016/j.quascirev.2022.107924 (Xiao et al. 2023)	NCBI
+NC_013836.1		NC_013836.1 | Cervus canadensis xanthopygus (Clade 1)		Cervus canadensis	xanthopygus	Clade 1				unpublished	NCBI
+KJ025072.1		KJ025072.1 | Cervus canadensis songaricus (Clade 2)		Cervus canadensis	songaricus	Clade 2				unpublished	NCBI
+NC_014703.1		NC_014703.1 | Cervus canadensis songaricus (Clade 2)		Cervus canadensis	songaricus	Clade 2				unpublished	NCBI
+OL884455.1	CADG64	OL884455.1 | CADG64 | Cervus canadensis songaricus (Clade 2) | China >43ky		Cervus canadensis	songaricus	Clade 2		>43ky	China	10.1016/j.quascirev.2022.107924 (Xiao et al. 2023)	NCBI
+A50885_SP11521		A50885_SP11521 | Cervus canadensis songaricus (Clade 2) | Russia ~47ky		Cervus canadensis	songaricus	Clade 2		~47ky	Russia	10.1038/s41586-023-06035-2 (Essel et al. 2023)	Author
+A50881_SP11516		A50881_SP11516 | Cervus canadensis songaricus (Clade 2) | Russia ~2ky		Cervus canadensis	songaricus	Clade 2		~2ky	Russia	10.1038/s41586-023-06035-2 (Essel et al. 2023)	Author
+NC_039923.1		NC_039923.1 | Cervus canadensis kansuensis (Clade 2)		Cervus canadensis	kansuensis	Clade 2				10.1080/23802359.2019.1607588 (Liu et al. 2019)	NCBI
+KP172593.1		KP172593.1 | Cervus canadensis alashanicus (Clade 3) | China		Cervus canadensis	alashanicus	Clade 3			China	10.3109/19401736.2015.1018200 (Liu et al. 2016)	NCBI
+KU942399.1		KU942399.1 | Cervus canadensis alashanicus (Clade 3) | China		Cervus canadensis	alashanicus	Clade 3			China	unpublished	NCBI
+OP764651.1	YC1	OP764651.1 | YC1 | Cervus canadensis alashanicus (Clade 3) | China		Cervus canadensis	alashanicus	Clade 3			China	10.1016/j.quascirev.2022.107924 (Xiao et al. 2023)	NCBI
+MT784751.1	CADG522	MT784751.1 | CADG522 | Cervus canadensis alashanicus (Clade 3) | China ~4ky		Cervus canadensis	alashanicus	Clade 3		~4ky	China	10.19615/j.cnki.1000-3118.200722 (Xiao et al. 2020)	NCBI
+MT784752.1	CADG527	MT784752.1 | CADG527 | Cervus canadensis alashanicus (Clade 3) | China ~5ky		Cervus canadensis	alashanicus	Clade 3		~5ky	China	10.19615/j.cnki.1000-3118.200722 (Xiao et al. 2020)	NCBI
+PP191140.1	BWJT06S	PP191140.1 | BWJT06S | Cervus canadensis alashanicus (Clade 3) | China		Cervus canadensis	alashanicus	Clade 3			China	unpublished	NCBI
+PP191141.1	BWJT07S	PP191141.1 | BWJT07S | Cervus canadensis alashanicus (Clade 3) | China		Cervus canadensis	alashanicus	Clade 3			China	unpublished	NCBI
+PP191142.1	BWJT08S	PP191142.1 | BWJT08S | Cervus canadensis alashanicus (Clade 3) | China		Cervus canadensis	alashanicus	Clade 3			China	unpublished	NCBI
+NC_050863.1		NC_050863.1 | Cervus canadensis nannodes (Clade 4) | South Korea		Cervus canadensis	nannodes	Clade 4			South Korea	10.1080/23802359.2020.1780983 (Kim et al. 2020)	NCBI
+CM033226.1	Bull #8	CM033226.1 | Bull #8 | Cervus canadensis (Clade 4) | USA		Cervus canadensis		Clade 4			USA	10.1371/journal.pone.0249899 (Masonbrink et al. 2021)	NCBI
+OL679923.1	SIB1	OL679923.1 | SIB1 | Cervus canadensis sibiricus (Clade 4) | Russa		Cervus canadensis	sibiricus	Clade 4			Russa	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+A50882_SP11517		A50882_SP11517 | Cervus canadensis sibiricus (Clade 4) | Russia ~12ky		Cervus canadensis	sibiricus	Clade 4		~12ky	Russia	10.1038/s41586-023-06035-2 (Essel et al. 2023)	Author
+A50880_SP11515		A50880_SP11515 | Cervus canadensis sibiricus (Clade 4) | Russia ~0.3ky		Cervus canadensis	sibiricus	Clade 4		~0.3ky	Russia	10.1038/s41586-023-06035-2 (Essel et al. 2023)	Author
+JN632690.1		JN632690.1 | Cervus albirostris		Cervus albirostris						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+MF966595.1		MF966595.1 | Cervus albirostris		Cervus albirostris						10.1080/23802359.2018.1467216 (Liu et al. 2018)	NCBI
+MF872248.1	ZMUC5	MF872248.1 | ZMUC5 | Cervus elaphus (A) | Denmark ~9.5ky		Cervus elaphus		A		~9.5ky	Denmark	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+OL679912.1	WEST1	OL679912.1 | WEST1 | Cervus elaphus (A) | Poland		Cervus elaphus		A			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+NC_007704.1		NC_007704.1 | Cervus elaphus (A) | New Zealand		Cervus elaphus		A			New Zealand	unpublished	NCBI
+OL679913.1	WEST2	OL679913.1 | WEST2 | Cervus elaphus (A) | Poland		Cervus elaphus		A			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679914.1	WEST3	OL679914.1 | WEST3 | Cervus elaphus (A) | Poland		Cervus elaphus		A			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679915.1	WEST4	OL679915.1 | WEST4 | Cervus elaphus (A) | Poland		Cervus elaphus		A			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+MF872247.1	ZMUC2	MF872247.1 | ZMUC2 | Cervus elaphus (A) | Denmark ~4ky		Cervus elaphus		A		~4ky	Denmark	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+KX449334.1		KX449334.1 | Cervus elaphus macneilli (A) | China		Cervus elaphus	macneilli	A			China	unpublished	NCBI
+MF872239.1	CGG-1-014525	MF872239.1 | CGG-1-014525 | Cervus elaphus (A) | Linares, Spain >38ky		Cervus elaphus		A		>38ky	Linares, Spain	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+MF872244.1	CGG-1-014526	MF872244.1 | CGG-1-014526 | Cervus elaphus (A) | Linares, Spain >38ky		Cervus elaphus		A		>38ky	Linares, Spain	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+MF872238.1	CGG-1-014530	MF872238.1 | CGG-1-014530 | Cervus elaphus (A) | Linares, Spain >38ky		Cervus elaphus		A		>38ky	Linares, Spain	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+MF872243.1	CGG-1-014537	MF872243.1 | CGG-1-014537 | Cervus elaphus (A) | Linares, Spain >38ky		Cervus elaphus		A		>38ky	Linares, Spain	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+MF872249.1	CGG-1-014538	MF872249.1 | CGG-1-014538 | Cervus elaphus (A) | Linares, Spain >38ky		Cervus elaphus		A		>38ky	Linares, Spain	10.1002/ece3.3553 (Rey-Iglesia et al. 2017)	NCBI
+KT290948.1		KT290948.1 | Cervus elaphus hippelaphus (C) | Hungary		Cervus elaphus	hippelaphus	C			Hungary	10.1556/018.67.2016.2.2 (Frank et al. 2016)	NCBI
+OL679916.1	EAST1	OL679916.1 | EAST1 | Cervus elaphus (C) | Poland		Cervus elaphus		C			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679917.1	EAST2	OL679917.1 | EAST2 | Cervus elaphus (C) | Poland		Cervus elaphus		C			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679918.1	EAST3	OL679918.1 | EAST3 | Cervus elaphus (C) | Poland		Cervus elaphus		C			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679919.1	MAR1	OL679919.1 | MAR1 | Cervus elaphus maral (E) | Iran		Cervus elaphus	maral	E			Iran	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679920.1	MES1	OL679920.1 | MES1 | Cervus elaphus (D) | Poland		Cervus elaphus		D			Poland	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679921.1	MES2	OL679921.1 | MES2 | Cervus elaphus (D) | Italy		Cervus elaphus		D			Italy	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+OL679922.1	TUN1	OL679922.1 | TUN1 | Cervus elaphus (B) | Tunesia		Cervus elaphus		B			Tunesia	10.1038/s41598-022-20763-x (Mackiewicz et al. 2022)	NCBI
+NC_013840.1		NC_013840.1 | Cervus hanglu yarkandensis		Cervus hanglu	yarkandensis					unpublished	NCBI
+NC_031835.1		NC_031835.1 | Rusa unicolor		Rusa unicolor						unpublished	NCBI
+KY946815.1		KY946815.1 | Rusa unicolor hainana		Rusa unicolor	hainana					unpublished	NCBI
+NC_008414.1		NC_008414.1 | Rusa unicolor swinhoei		Rusa unicolor	swinhoei					unpublished	NCBI
+JN632699.1		JN632699.1 | Rusa timorensis		Rusa timorensis						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632698.1		JN632698.1 | Rusa alfredi		Rusa alfredi						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632632.1		JN632632.1 | Elaphurus davidianus		Elaphurus davidianus						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+NC_014701.1		NC_014701.1 | Panolia eldi		Panolia eldi						unpublished	NCBI
+KU133959.1		KU133959.1 | Panolia eldi		Panolia eldi						10.1016/j.genrep.2017.10.001 (Tabasum et al. 2017)	NCBI
+JN632629.1		JN632629.1 | Dama dama		Dama dama						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632630.1		JN632630.1 | Dama mesopotamica		Dama mesopotamica						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+MW802562.1		MW802562.1 | Megaloceros giganteus (Clade 1) | Goyet, Belgium ~35ky		Megaloceros giganteus		Clade 1	OxA-11784	~35ky	Goyet, Belgium	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802543.1		MW802543.1 | Megaloceros giganteus (Clade 1) | Russia ~57ky		Megaloceros giganteus		Clade 1	OxA-19513	~57ky	Russia	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802571.1		MW802571.1 | Megaloceros giganteus (Clade 2) | France ~51ky		Megaloceros giganteus		Clade 2	OxA-23086	~51ky	France	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802545.1		MW802545.1 | Megaloceros giganteus (Clade 2) | Poland ~50ky		Megaloceros giganteus		Clade 2	OxA-11099	~50ky	Poland	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802575.1		MW802575.1 | Megaloceros giganteus (Clade 3) | Austria ~48ky		Megaloceros giganteus		Clade 3	OxA-10677	~48ky	Austria	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802566.1		MW802566.1 | Megaloceros giganteus (Clade 3) | Russia ~52ky		Megaloceros giganteus		Clade 3	OxA-19683	~52ky	Russia	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802574.1		MW802574.1 | Megaloceros giganteus (Clade 4) | Shulgovka, Ukraine ~27ky		Megaloceros giganteus		Clade 4	OxA-19655	~27ky	Shulgovka, Ukraine	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802569.1		MW802569.1 | Megaloceros giganteus (Clade 4) | Fladmosen, Denmark ~13ky		Megaloceros giganteus		Clade 4	K-5657	~13ky	Fladmosen, Denmark	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802546.1		MW802546.1 | Megaloceros giganteus (Clade 5) | France ~44ky		Megaloceros giganteus		Clade 5	OxA-23085	~44ky	France	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802573.1		MW802573.1 | Megaloceros giganteus (Clade 5) | Isle of Man ~14ky		Megaloceros giganteus		Clade 5	OxA-34329	~14ky	Isle of Man	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802572.1		MW802572.1 | Megaloceros giganteus (Clade 5) | Denmark ~14ky		Megaloceros giganteus		Clade 5	OxA-10236	~14ky	Denmark	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802558.1		MW802558.1 | Megaloceros giganteus (Clade 5) | Ireland ~13ky		Megaloceros giganteus		Clade 5		~13ky	Ireland	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MW802553.1		MW802553.1 | Megaloceros giganteus (Clade 5) | Russia ~7ky		Megaloceros giganteus		Clade 5	OxA-13015	~7ky	Russia	10.1098/rspb.2020.1864 (Rey-Iglesia et al. 2021)	NCBI
+MG788693.1		MG788693.1 | Rucervus duvauceli		Rucervus duvauceli						unpublished	NCBI
+JN632696.1		JN632696.1 | Rucervus duvauceli		Rucervus duvauceli						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632599.1		JN632599.1 | Axis axis		Axis axis						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632600.1		JN632600.1 | Axis porcinus		Axis porcinus						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+NC_008749.1		NC_008749.1 | Elaphodus cephalophus		Elaphodus cephalophus						10.1080/19401730802389517 (Pang et al. 2008)	NCBI
+NC_004577.1		NC_004577.1 | Muntiacus crinifrons		Muntiacus crinifrons						unpublished	NCBI
+NC_004563.1		NC_004563.1 | Muntiacus muntjak		Muntiacus muntjak						unpublished	NCBI
+NC_004069.1		NC_004069.1 | Muntiacus reevesi		Muntiacus reevesi						unpublished	NCBI
+NC_008491.1		NC_008491.1 | Muntiacus reevesi micrurus		Muntiacus reevesi	micrurus					unpublished	NCBI
+NC_011821.1		NC_011821.1 | Hydropotes inermis		Hydropotes inermis						unpublished	NCBI
+JX254914.1		JX254914.1 | Hydropotes inermis argyroptus		Hydropotes inermis	argyroptus					10.3109/19401736.2012.710229 (Kim et al. 2012)	NCBI
+KJ681480.1	Cc1	KJ681480.1 | Cc1 | Capreolus capreolus (C1) | Poland		Capreolus capreolus		C1			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681481.1	Cc2	KJ681481.1 | Cc2 | Capreolus capreolus (C1) | Poland		Capreolus capreolus		C1			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681482.1	Cc3	KJ681482.1 | Cc3 | Capreolus capreolus (C1) | Poland		Capreolus capreolus		C1			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+NC_020684.1	CYTO	NC_020684.1 | CYTO | Capreolus capreolus (C2)		Capreolus capreolus		C2				10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+KJ681486.1	Cc7	KJ681486.1 | Cc7 | Capreolus capreolus (C2) | Poland		Capreolus capreolus		C2			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681485.1	Cc6	KJ681485.1 | Cc6 | Capreolus capreolus (C2) | Poland		Capreolus capreolus		C2			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681483.1	Cc4	KJ681483.1 | Cc4 | Capreolus capreolus (C3) | Poland		Capreolus capreolus		C3			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681484.1	Cc5	KJ681484.1 | Cc5 | Capreolus capreolus (C3) | Poland		Capreolus capreolus		C3			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+NC_025271.1	Cp5	NC_025271.1 | Cp5 | Capreolus pyrargus (P1) | Russia		Capreolus pyrargus		P1			Russia	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681490.1	Cp3	KJ681490.1 | Cp3 | Capreolus pyrargus (P1) | Poland		Capreolus pyrargus		P1			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681488.1	Cp1	KJ681488.1 | Cp1 | Capreolus pyrargus (P1) | Poland		Capreolus pyrargus		P1			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681493.1	Cp6	KJ681493.1 | Cp6 | Capreolus pyrargus (P1) | Russia		Capreolus pyrargus		P1			Russia	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+PP068269.1	NJ26S	PP068269.1 | NJ26S | Capreolus pyrargus (P1) | China ~3ky		Capreolus pyrargus		P1		~3ky	China	10.1080/23802359.2024.2403407 (Song et al. 2024)	NCBI
+MK795818.1		MK795818.1 | Capreolus pyrargus (P2) | China		Capreolus pyrargus		P2			China	10.1080/23802359.2019.1638842 (Li et al. 2019)	NCBI
+OK041027.1	CADG626	OK041027.1 | CADG626 | Capreolus pyrargus (P2) | China ~7ky		Capreolus pyrargus		P2		~7ky	China	10.3390/genes13010114 (Deng et al. 2022)	NCBI
+OK041025.1	CADG573	OK041025.1 | CADG573 | Capreolus pyrargus (P2) | China ~9.5ky		Capreolus pyrargus		P2		~9.5ky	China	10.3390/genes13010114 (Deng et al. 2022)	NCBI
+MN485773.1		MN485773.1 | Capreolus pyrargus (P2) | China		Capreolus pyrargus		P2			China	unpublished	NCBI
+OK323229.1	CADG842	OK323229.1 | CADG842 | Capreolus pyrargus (P3) | China ~9ky		Capreolus pyrargus		P3		~9ky	China	10.3390/genes13010114 (Deng et al. 2022)	NCBI
+KJ681494.1		KJ681494.1 | Capreolus pyrargus (P3) | Russia		Capreolus pyrargus		P3			Russia	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+KJ681491.1	Cp4	KJ681491.1 | Cp4 | Capreolus pyrargus (P3) | Poland		Capreolus pyrargus		P3			Poland	10.5061/dryad.tm8k3 (Matosiuk et al. 2014)	NCBI
+OK041026.1	CADG580	OK041026.1 | CADG580 | Capreolus pyrargus (P3) | China ~11ky		Capreolus pyrargus		P3		~11ky	China	10.3390/genes13010114 (Deng et al. 2022)	NCBI
+SB_B20a		SB_B20a | Rangifer tarandus platyrhynchus (BEL) | Svalbard, Norway ~2.5ky		Rangifer tarandus	platyrhynchus	BEL		~2.5ky	Svalbard, Norway	10.1111/mec.17274 (Kellner et al. 2024)	Download
+SB_MLM80		SB_MLM80 | Rangifer tarandus platyrhynchus (BEL) | Svalbard, Norway ~4ky		Rangifer tarandus	platyrhynchus	BEL		~4ky	Svalbard, Norway	10.1111/mec.17274 (Kellner et al. 2024)	Download
+SB_R20		SB_R20 | Rangifer tarandus platyrhynchus (BEL) | Svalbard, Norway ~0.5ky		Rangifer tarandus	platyrhynchus	BEL		~0.5ky	Svalbard, Norway	10.1111/mec.17274 (Kellner et al. 2024)	Download
+NVZ_T_2602		NVZ_T_2602 | Rangifer tarandus (BEL) | Russia		Rangifer tarandus		BEL			Russia	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+FJL_FJL1a		FJL_FJL1a | Rangifer tarandus (BEL) | Russia ~3ky		Rangifer tarandus		BEL		~3ky	Russia	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+FJL_FJL3		FJL_FJL3 | Rangifer tarandus (BEL) | Russia ~5ky		Rangifer tarandus		BEL		~5ky	Russia	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+C_25		C_25 | Rangifer tarandus caribou (BEL) | Canada		Rangifer tarandus	caribou	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+F_Re7573		F_Re7573 | Rangifer tarandus (BEL) | Finland		Rangifer tarandus		BEL			Finland	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+C_27		C_27 | Rangifer tarandus pearyi (BEL) | Canada		Rangifer tarandus	pearyi	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+EG_HOC#5		EG_HOC#5 | Rangifer tarandus groenlandicus (BEL) | Greenland		Rangifer tarandus	groenlandicus	BEL			Greenland	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+C_21		C_21 | Rangifer tarandus caribou (BEL) | Canada		Rangifer tarandus	caribou	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+R_Re6847		R_Re6847 | Rangifer tarandus (BEL) | Taimyr, Russia		Rangifer tarandus		BEL			Taimyr, Russia	10.1016/j.isci.2023.107811 (Dussex et al. 2023)	Download
+S_Rt026		S_Rt026 | Rangifer tarandus fennicus (BEL) | Sweden		Rangifer tarandus	fennicus	BEL			Sweden	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+NC_007703.1		NC_007703.1 | Rangifer tarandus (BEL)		Rangifer tarandus		BEL				unpublished	Download
+WG_41667		WG_41667 | Rangifer tarandus groenlandicus (BEL) | Greenland		Rangifer tarandus	groenlandicus	BEL			Greenland	10.1111/mec.16166 (Taylor et al. 2021)	Download
+KM506758.1		KM506758.1 | Rangifer tarandus phylarcus (BEL)		Rangifer tarandus	phylarcus	BEL				unpublished	Download
+FJL_FJL1b		FJL_FJL1b | Rangifer tarandus (BEL) | Russia ~4ky		Rangifer tarandus		BEL		~4ky	Russia	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+C_10		C_10 | Rangifer tarandus caribou (BEL) | Canada		Rangifer tarandus	caribou	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+N_Re4581		N_Re4581 | Rangifer tarandus tarandus (BEL) | Norway		Rangifer tarandus	tarandus	BEL			Norway	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+N_Re5052		N_Re5052 | Rangifer tarandus tarandus (BEL) | Norway		Rangifer tarandus	tarandus	BEL			Norway	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+S_Rt017		S_Rt017 | Rangifer tarandus tarandus (BEL) | Sweden		Rangifer tarandus	tarandus	BEL			Sweden	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+S_Rt020		S_Rt020 | Rangifer tarandus tarandus (BEL) | Sweden		Rangifer tarandus	tarandus	BEL			Sweden	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+R_Re6807		R_Re6807 | Rangifer tarandus (BEL) | Taimyr, Russia		Rangifer tarandus		BEL			Taimyr, Russia	10.1038/s41598-024-54296-2 (Hold et al. 2024)	Download
+C_1		C_1 | Rangifer tarandus grantii (BEL) | Canada		Rangifer tarandus	grantii	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_2		C_2 | Rangifer tarandus grantii (BEL) | Canada		Rangifer tarandus	grantii	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_3		C_3 | Rangifer tarandus groenlandicus (BEL) | Canada		Rangifer tarandus	groenlandicus	BEL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_12		C_12 | Rangifer tarandus caribou (NAL) | Canada		Rangifer tarandus	caribou	NAL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_13		C_13 | Rangifer tarandus caribou (NAL) | Canada		Rangifer tarandus	caribou	NAL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_14		C_14 | Rangifer tarandus caribou (NAL) | Canada		Rangifer tarandus	caribou	NAL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_15		C_15 | Rangifer tarandus caribou (NAL) | Canada		Rangifer tarandus	caribou	NAL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+C_16		C_16 | Rangifer tarandus caribou (NAL) | Canada		Rangifer tarandus	caribou	NAL			Canada	10.1111/mec.16166 (Taylor et al. 2021)	Download
+JN632658.1		JN632658.1 | Mazama gouazoubira		Mazama gouazoubira						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632681.1		JN632681.1 | Ozotoceros bezoarticus		Ozotoceros bezoarticus						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632659.1		JN632659.1 | Mazama nemorivaga		Mazama nemorivaga						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632692.1		JN632692.1 | Pudu puda		Pudu puda						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632603.1		JN632603.1 | Blastocerus dichotomus		Blastocerus dichotomus						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632661.1		JN632661.1 | Mazama rufina		Mazama rufina						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632691.1		JN632691.1 | Pudu mephistophiles		Pudu mephistophiles						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632670.1		JN632670.1 | Odocoileus hemionus		Odocoileus hemionus						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+JN632656.1		JN632656.1 | Mazama americana		Mazama americana						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+NC_015247.1		NC_015247.1 | Odocoileus virginianus		Odocoileus virginianus						10.1371/journal.pone.0015811 (Seabury et al. 2011)	NCBI
+JN632595.1		JN632595.1 | Alces alces		Alces alces						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
+KP405229.1		KP405229.1 | Alces alces cameloides		Alces alces	cameloides					unpublished	NCBI
