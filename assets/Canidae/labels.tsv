@@ -78,10 +78,10 @@ CGG25		CGG25 | Canis lupus  | Yana RHS, Siberia, Russia ~31.5ky		Canis lupus 			
 CLIO-VAL-050		CLIO-VAL-050 | Canis lupus  | Ogorokha River, Siberia, Russia ~36ky		Canis lupus 				~36ky	Ogorokha River, Siberia, Russia	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 CGG26		CGG26 | Canis lupus  | Yana RHS, Siberia, Russia ~31ky		Canis lupus 				~31ky	Yana RHS, Siberia, Russia	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 MK937009.1		MK937009.1 | CGG26 | Canis lupus | Yana site, Russia ~30 ky		Canis lupus 			Wolf			10.1111/mec.15329 (Loog et al. 2019)	NCBI
-DQ480497.1		DQ480497.1 | Canis lupus familiaris (A)		Canis lupus familiaris		Clade A	Dog			10.1101/gr.5117706 (Bjornerfeldt et al. 2006)	NCBI
-KF661084.1		KF661084.1 | Canis lupus familiaris (A) | Cerro Lutz, Argentinia ~1 ky		Canis lupus familiaris		Clade A	Dog			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
-KF661083.1		KF661083.1 | Canis lupus familiaris (A) | Koster site, Illinois, USA ~8.5 ky		Canis lupus familiaris		Clade A	Dog			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
-KF661086.1		KF661086.1 | Canis lupus familiaris (A) | Florida, USA ~1 ky		Canis lupus familiaris		Clade A	Dog			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
+DQ480497.1		DQ480497.1 | Canis lupus familiaris (A)		Canis lupus familiaris			Clade A			10.1101/gr.5117706 (Bjornerfeldt et al. 2006)	NCBI
+KF661084.1		KF661084.1 | Canis lupus familiaris (A) | Cerro Lutz, Argentinia ~1 ky		Canis lupus familiaris			Clade A			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
+KF661083.1		KF661083.1 | Canis lupus familiaris (A) | Koster site, Illinois, USA ~8.5 ky		Canis lupus familiaris			Clade A			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
+KF661086.1		KF661086.1 | Canis lupus familiaris (A) | Florida, USA ~1 ky		Canis lupus familiaris			Clade A			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
 AL3284		AL3284 | Canis lupus  | Shaitanskaya Cave, Russia ~21ky		Canis lupus 				~21ky	Shaitanskaya Cave, Russia	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 IN18-005		IN18-005 | Canis lupus  | Belaya Gora, Siberia, Russia ~18ky		Canis lupus 				~18ky	Belaya Gora, Siberia, Russia	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 JK2181		JK2181 | Canis lupus  | Hohle Fels, Germany ~15ky		Canis lupus 				~15ky	Hohle Fels, Germany	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
@@ -103,11 +103,11 @@ JK2179		JK2179 | Canis lupus  | Hohle Fels, Germany ~13ky		Canis lupus 				~13ky
 PON012		PON012 | Canis lupus  | Alvastra, Sweden ~5ky		Canis lupus 				~5ky	Alvastra, Sweden	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 KF661038.1		KF661038.1 | Canis lupus | Finland		Canis lupus 			Wolf			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
 KF661090.1		KF661090.1 | Canis lupus | Alaska, USA ~20.8 ky		Canis lupus 			Wolf			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
-KF661093.1		KF661093.1 | Canis lupus familiaris (C) | Oberkassel, Germany ~14.7 ky		Canis lupus familiaris		Clade C	Dog			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
-KF661094.1		KF661094.1 | Canis lupus familiaris (C) | Kartstein cave, Germany ~12.5 ky		Canis lupus familiaris		Clade C	Dog			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
-DQ480501.1		DQ480501.1 | Canis lupus familiaris (C)		Canis lupus familiaris		Clade C	Dog			10.1101/gr.5117706 (Bjornerfeldt et al. 2006)	NCBI
-KX379529.1		KX379529.1 | HXH | Canis lupus familiaris (C) | Herxheim, Germany ~7 ky		Canis lupus familiaris		Clade C	Dog			10.1038/ncomms16082 (Botigué et al. 2017)	NCBI
-KX379528.1		KX379528.1 | CTC | Canis lupus familiaris (C) | Cherry Tree Cave, Germany ~5 ky		Canis lupus familiaris		Clade C	Dog			10.1038/ncomms16082 (Botigué et al. 2017)	NCBI
+KF661093.1		KF661093.1 | Canis lupus familiaris (C) | Oberkassel, Germany ~14.7 ky		Canis lupus familiaris			Clade C			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
+KF661094.1		KF661094.1 | Canis lupus familiaris (C) | Kartstein cave, Germany ~12.5 ky		Canis lupus familiaris			Clade C			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
+DQ480501.1		DQ480501.1 | Canis lupus familiaris (C)		Canis lupus familiaris			Clade C			10.1101/gr.5117706 (Bjornerfeldt et al. 2006)	NCBI
+KX379529.1		KX379529.1 | HXH | Canis lupus familiaris (C) | Herxheim, Germany ~7 ky		Canis lupus familiaris			Clade C			10.1038/ncomms16082 (Botigué et al. 2017)	NCBI
+KX379528.1		KX379528.1 | CTC | Canis lupus familiaris (C) | Cherry Tree Cave, Germany ~5 ky		Canis lupus familiaris			Clade C			10.1038/ncomms16082 (Botigué et al. 2017)	NCBI
 KF661060.1		KF661060.1 | Canis lupus | Mexico 1		Canis lupus 			Wolf			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
 Tumat1		Tumat1 | Canis lupus  | Tumat, Siberia ~14.5ky		Canis lupus 				~14.5ky	Tumat, Siberia	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 CGG20		CGG20 | Canis lupus  | Nikita Lake, Siberia, Russia ~13.5ky		Canis lupus 				~13.5ky	Nikita Lake, Siberia, Russia	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
@@ -123,7 +123,7 @@ KF661049.1		KF661049.1 | Canis lupus | Poland 2		Canis lupus 			Wolf			10.1126/s
 CANIS-ALAS-016		CANIS-ALAS-016 | Canis lupus  | Titaluk River, Alaska ~15.5ky		Canis lupus 				~15.5ky	Titaluk River, Alaska	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
 KF661046.1		KF661046.1 | Canis lupus | Russia 3		Canis lupus 			Wolf			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
 DS-CANIS-HMNH-011		DS-CANIS-HMNH-011 | Canis lupus  | Leány-barlang, Hungary ~7ky		Canis lupus 				~7ky	Leány-barlang, Hungary	10.1038/s41586-022-04824-9 (Bergström et al. 2022)	Download
-EU408260.1		EU408260.1 | Canis lupus familiaris (B)		Canis lupus familiaris		Clade B	Dog			10.1111/j.1556-4029.2008.00952.x (Webb et al. 2009)	NCBI
+EU408260.1		EU408260.1 | Canis lupus familiaris (B)		Canis lupus familiaris			Clade B			10.1111/j.1556-4029.2008.00952.x (Webb et al. 2009)	NCBI
 KC896375.1		KC896375.1 | Canis lupus | Mongolia		Canis lupus 			Wolf			10.3109/19401736.2013.823186 (Zhang et al. 2015)	NCBI
 KF661056.1		KF661056.1 | Canis lupus | Canada 1		Canis lupus 			Wolf			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI
 KF661058.1		KF661058.1 | Canis lupus | Alaska 1		Canis lupus 			Wolf			10.1126/science.1243650 (Thalmann et al. 2013)	NCBI

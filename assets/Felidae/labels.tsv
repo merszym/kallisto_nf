@@ -31,9 +31,9 @@ OK512985.1	A322	OK512985.1 | A322 | Panthera spelaea (Clade 1) | Dawson, Canada 
 OK513001.1	A5273	OK513001.1 | A5273 | Panthera spelaea (Clade 1) | Duvannyy Yar, Russia >61ky	Pantherinae	Panthera spelaea		Clade 1		>61ky	Duvannyy Yar, Russia	10.1111/mec.16267 (Salis et al. 2021)	NCBI
 OK513003.1	A5275	OK513003.1 | A5275 | Panthera spelaea (Clade 1) | Krestovka River, Russia ~54ky	Pantherinae	Panthera spelaea		Clade 1		~54ky	Krestovka River, Russia	10.1111/mec.16267 (Salis et al. 2021)	NCBI
 OK513002.1	A5274	OK513002.1 | A5274 | Panthera spelaea (Clade 1) | Khromskaya Guba, Russia >50ky	Pantherinae	Panthera spelaea		Clade 1		>50ky	Khromskaya Guba, Russia	10.1111/mec.16267 (Salis et al. 2021)	NCBI
-OK513008.1	A5295	OK513008.1 | A5295 | Panthera spelaea | Bolshoi Liakhovsky Island, Russia >62ky	Pantherinae	Panthera spelaea				>62ky	Bolshoi Liakhovsky Island, Russia	10.1111/mec.16267 (Salis et al. 2021)	NCBI
-OK513014.1	A5353	OK513014.1 | A5353 | Panthera spelaea | Alaska, USA ~12ky	Pantherinae	Panthera spelaea				~12ky	Alaska, USA	10.1111/mec.16267 (Salis et al. 2021)	NCBI
-KX258452.1	F-2678/70	KX258452.1 | F-2678/70 | Panthera spelaea | Chukotka, Russia 	Pantherinae	Panthera spelaea					Chukotka, Russia	10.5334/oq.24 (Barnett et al. 2016)	NCBI
+OK513008.1	A5295	OK513008.1 | A5295 | Panthera spelaea | Bolshoi Liakhovsky Island, Russia >62ky	Pantherinae	Panthera spelaea		Basal		>62ky	Bolshoi Liakhovsky Island, Russia	10.1111/mec.16267 (Salis et al. 2021)	NCBI
+OK513014.1	A5353	OK513014.1 | A5353 | Panthera spelaea | Alaska, USA ~12ky	Pantherinae	Panthera spelaea		Basal		~12ky	Alaska, USA	10.1111/mec.16267 (Salis et al. 2021)	NCBI
+KX258452.1	F-2678/70	KX258452.1 | F-2678/70 | Panthera spelaea | Chukotka, Russia 	Pantherinae	Panthera spelaea		Basal			Chukotka, Russia	10.5334/oq.24 (Barnett et al. 2016)	NCBI
 OK512988.1	A5178	OK512988.1 | A5178 | Panthera atrox | Natural Trap Cave, Wyoming, USA ~25ky	Pantherinae	Panthera atrox				~25ky	Natural Trap Cave, Wyoming, USA	10.1111/mec.16267 (Salis et al. 2021)	NCBI
 OK513015.1	A5355	OK513015.1 | A5355 | Panthera atrox | Natural Trap Cave, Wyoming, USA ~25ky	Pantherinae	Panthera atrox				~25ky	Natural Trap Cave, Wyoming, USA	10.1111/mec.16267 (Salis et al. 2021)	NCBI
 OK513016.1	A5357	OK513016.1 | A5357 | Panthera atrox | Natural Trap Cave, Wyoming, USA ~24ky	Pantherinae	Panthera atrox				~24ky	Natural Trap Cave, Wyoming, USA	10.1111/mec.16267 (Salis et al. 2021)	NCBI

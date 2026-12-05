@@ -104,13 +104,13 @@ GQ464249.1		GQ464249.1 | Bos grunniens (Clade II)	Bos_Bison	Bos mutus/grunniens	
 NC_046055.1	DZO20190618	NC_046055.1 | DZO20190618 | Bos grunniens (Clade II)	Bos_Bison	Bos mutus/grunniens		Clade II				10.1080/23802359.2019.1692721 (Guo et al. 2019)	NCBI
 GQ464267.1		GQ464267.1 | Bos grunniens (Clade II)	Bos_Bison	Bos mutus/grunniens		Clade II	Domestic Yak			10.1111/j.1365-2699.2010.02379.x (Wang et al. 2010)	NCBI
 GQ464260.1		GQ464260.1 | Bos grunniens (Clade III)	Bos_Bison	Bos mutus/grunniens		Clade III	Domestic Yak			10.1111/j.1365-2699.2010.02379.x (Wang et al. 2010)	NCBI
-PX387681.1	AG036	PX387681.1 | AG036 | Bos mutus (X) | Denisova Cave, Russia, ~130ky	Bos_Bison	Bos mutus/grunniens		X	Yak X	~130ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
-PX387684.1	UP175	PX387684.1 | UP175 | Bos mutus (X) | Hyaena Den Cave, Russia	Bos_Bison	Bos mutus/grunniens		X	Yak X		Hyaena Den Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
-PX387683.1	UP174	PX387683.1 | UP174 | Bos mutus (X) | Hyaena Den Cave, Russia	Bos_Bison	Bos mutus/grunniens		X	Yak X		Hyaena Den Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
-PX387678.1	UP193	PX387678.1 | UP193 | Bos mutus (X) | Yenisei River, Russia	Bos_Bison	Bos mutus/grunniens		X	Yak X		Yenisei River, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
-PX387680.1	AG028	PX387680.1 | AG028 | Bos mutus (X) | Denisova Cave, Russia, ~130ky	Bos_Bison	Bos mutus/grunniens		X	Yak X	~130ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
-PX387685.1	AG276	PX387685.1 | AG276 | Bos mutus (X) | Denisova Cave, Russia, ~130ky	Bos_Bison	Bos mutus/grunniens		X	Yak X	~130ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
-PX387677.1	AG008	PX387677.1 | AG008 | Bos mutus (X) | Denisova Cave, Russia, ~200ky	Bos_Bison	Bos mutus/grunniens		X	Yak X	~200ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387681.1	AG036	PX387681.1 | AG036 | Bos mutus (X) | Denisova Cave, Russia, ~130ky	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X	~130ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387684.1	UP175	PX387684.1 | UP175 | Bos mutus (X) | Hyaena Den Cave, Russia	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X		Hyaena Den Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387683.1	UP174	PX387683.1 | UP174 | Bos mutus (X) | Hyaena Den Cave, Russia	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X		Hyaena Den Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387678.1	UP193	PX387678.1 | UP193 | Bos mutus (X) | Yenisei River, Russia	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X		Yenisei River, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387680.1	AG028	PX387680.1 | AG028 | Bos mutus (X) | Denisova Cave, Russia, ~130ky	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X	~130ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387685.1	AG276	PX387685.1 | AG276 | Bos mutus (X) | Denisova Cave, Russia, ~130ky	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X	~130ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
+PX387677.1	AG008	PX387677.1 | AG008 | Bos mutus (X) | Denisova Cave, Russia, ~200ky	Bos_Bison	Bos mutus/grunniens		Clade X	Yak X	~200ky	Denisova Cave, Russia	10.1093/gbe/evaf206 (Gilardet et al. 2025)	NCBI
 NC_036020.1		NC_036020.1 | Bos frontalis	Bos_Bison	Bos frontalis						unpublished	NCBI
 NC_024818.1		NC_024818.1 | Bos gaurus	Bos_Bison	Bos gaurus						10.1016/j.crvi.2011.11.002 (Hassanin et al. 2011)	NCBI
 KX592184.1	A018	KX592184.1 | A018 | Bison bonasus (Bb1/1) | Sur’ya, Russia, ~13ky	Bos_Bison	Bison bonasus		Bb1/1	Schoetensacki?	~13ky	Sur’ya, Russia	10.1038/s41598-020-78040-8 (Mannen et al. 2020)	NCBI
@@ -143,32 +143,32 @@ KX898009.1	GRAL125	KX898009.1 | GRAL125 | Bison bonasus (Bb2) | Igue-du-Gral, Fr
 KX898013.1	Kud136	KX898013.1 | Kud136 | Bison bonasus (Bb2) | Kudaro, Georgia, ~38ky	Bos_Bison	Bison bonasus		Bb2	Wisent	~38ky	Kudaro, Georgia	10.1186/s12915-016-0317-7 (Massilani et al. 2016)	NCBI
 KX592175.1	A4093	KX592175.1 | A4093 | Bison bonasus (Bb2) | Mezmaiskaya Cave, Russia, >56ky	Bos_Bison	Bison bonasus		Bb2	Wisent	>56ky	Mezmaiskaya Cave, Russia	10.1038/s41598-020-78040-8 (Mannen et al. 2020)	NCBI
 KX898017.1	Mez130	KX898017.1 | Mez130 | Bison bonasus (Bb2) | Mezmaiskaya Cave, Russia, ~48ky	Bos_Bison	Bison bonasus		Bb2	Wisent	~48ky	Mezmaiskaya Cave, Russia	10.1186/s12915-016-0317-7 (Massilani et al. 2016)	NCBI
-MT576706.1		MT576706.1 | Bos taurus (Clade T) | China, ~4ky	Bos_Bison	Bos primigenius/taurus		Clade T		~4ky	China	10.1038/s41437-021-00428-7 (Xia et al. 2021)	NCBI
-NC_006853.1		NC_006853.1 | Bos taurus (Clade T)	Bos_Bison	Bos primigenius/taurus		Clade T				unpublished	NCBI
-NC_012706.1		NC_012706.1 | Bos taurus (Clade T)	Bos_Bison	Bos primigenius/taurus	javanicus	Clade T				unpublished	NCBI
-MT576801.1	SRR934397	MT576801.1 | SRR934397 | Bos taurus (Clade T) | Korea	Bos_Bison	Bos primigenius/taurus		Clade T			Korea	10.1038/s41437-021-00428-7 (Xia et al. 2021)	NCBI
-MZ901742.1	SKB_14	MZ901742.1 | SKB_14 | Bos taurus (Clade T) | Albania	Bos_Bison	Bos primigenius/taurus		Clade T			Albania	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-MT576827.1	WMG19	MT576827.1 | WMG19 | Bos taurus (Clade T) | Mongolia	Bos_Bison	Bos primigenius/taurus		Clade T			Mongolia	10.1038/s41437-021-00428-7 (Xia et al. 2021)	NCBI
-MN200846.1	CDY224	MN200846.1 | CDY224 | Bos taurus (Clade T) | China	Bos_Bison	Bos primigenius/taurus		Clade T			China	10.3390/ani9090641 (Xia et al. 2019)	NCBI
-MT576842.1	YB4	MT576842.1 | YB4 | Bos taurus (Clade T) | China	Bos_Bison	Bos primigenius/taurus		Clade T			China	10.3390/ani9090641 (Xia et al. 2019)	NCBI
-EU177849.1	GR316	EU177849.1 | GR316 | Bos taurus (Clade T) | Greece	Bos_Bison	Bos primigenius/taurus		Clade T			Greece	10.1016/j.cub.2008.01.019 (Achilli et al. 2008)	NCBI
-EU177863.1	Bos36	EU177863.1 | Bos36 | Bos taurus (Clade T) | Italy	Bos_Bison	Bos primigenius/taurus		Clade T			Italy	10.1016/j.cub.2008.01.019 (Achilli et al. 2008)	NCBI
-MZ901743.1	SKB_2	MZ901743.1 | SKB_2 | Bos taurus (Clade T) | Albania	Bos_Bison	Bos primigenius/taurus		Clade T			Albania	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-MZ901639.1	CGKO_5	MZ901639.1 | CGKO_5 | Bos taurus (Clade Q) | Greece	Bos_Bison	Bos primigenius/taurus		Clade Q			Greece	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-MZ901648.1	CGSP_10	MZ901648.1 | CGSP_10 | Bos taurus (Clade Q) | Greece	Bos_Bison	Bos primigenius/taurus		Clade Q			Greece	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-HQ184039.1	Chi466	HQ184039.1 | Chi466 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade Q			Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
-HQ184038.1	Cab1	HQ184038.1 | Cab1 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade Q			Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
-HQ184030.1	Chi467	HQ184030.1 | Chi467 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade Q			Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
-MZ901652.1	CGSR_12	MZ901652.1 | CGSR_12 | Bos taurus (Clade Q) | Greece	Bos_Bison	Bos primigenius/taurus		Clade Q			Greece	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-HQ184034.1	Rom534	HQ184034.1 | Rom534 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade Q			Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
-GU985279.1	CPC98	GU985279.1 | CPC98 | Bos primigenius (Clade P) | Carsington Pasture Cave, England, ~6ky	Bos_Bison	Bos primigenius/taurus		Clade P		~6ky	Carsington Pasture Cave, England	10.1371/journal.pone.0009255 (Edwards et al. 2010)	NCBI
-NC_013996.1		NC_013996.1 | Bos primigenius (Clade P)~6ky	Bos_Bison	Bos primigenius/taurus		Clade P		~6ky		10.1371/journal.pone.0009255 (Edwards et al. 2010)	NCBI
-MZ901404.1	CAM_21	MZ901404.1 | CAM_21 | Bos taurus (Clade P) | Austria	Bos_Bison	Bos primigenius/taurus		Clade P			Austria	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-MZ901405.1	CAM_22	MZ901405.1 | CAM_22 | Bos taurus (Clade P) | Austria	Bos_Bison	Bos primigenius/taurus		Clade P			Austria	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
-MF169211.1	Horn-10537	MF169211.1 | Horn-10537 | Bos primigenius (Clade P) | Denmark, ~0.5ky	Bos_Bison	Bos primigenius/taurus		Clade P		~0.5ky	Denmark	10.1016/j.jas.2018.09.001 (Bro-Jørgensen et al. 2018)	NCBI
-MF169212.1	Horn-10543	MF169212.1 | Horn-10543 | Bos primigenius (Clade P) | Denmark, ~0.5ky	Bos_Bison	Bos primigenius/taurus		Clade P		~0.5ky	Denmark	10.1016/j.jas.2018.09.001 (Bro-Jørgensen et al. 2018)	NCBI
-JQ437479.1		JQ437479.1 | Bos primigenius (Clade P) | Poland, ~1.5ky	Bos_Bison	Bos primigenius/taurus		Clade P		~1.5ky	Poland	unpublished	NCBI
-MF169213.1	Horn-CMLIX	MF169213.1 | Horn-CMLIX | Bos primigenius (Clade P) | Denmark, ~0.5ky	Bos_Bison	Bos primigenius/taurus		Clade P		~0.5ky	Denmark	10.1016/j.jas.2018.09.001 (Bro-Jørgensen et al. 2018)	NCBI
+MT576706.1		MT576706.1 | Bos taurus (Clade T) | China, ~4ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T	~4ky	China	10.1038/s41437-021-00428-7 (Xia et al. 2021)	NCBI
+NC_006853.1		NC_006853.1 | Bos taurus (Clade T)	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T			unpublished	NCBI
+NC_012706.1		NC_012706.1 | Bos taurus (Clade T)	Bos_Bison	Bos primigenius/taurus	javanicus	Clade TPQ	Clade T			unpublished	NCBI
+MT576801.1	SRR934397	MT576801.1 | SRR934397 | Bos taurus (Clade T) | Korea	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		Korea	10.1038/s41437-021-00428-7 (Xia et al. 2021)	NCBI
+MZ901742.1	SKB_14	MZ901742.1 | SKB_14 | Bos taurus (Clade T) | Albania	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		Albania	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+MT576827.1	WMG19	MT576827.1 | WMG19 | Bos taurus (Clade T) | Mongolia	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		Mongolia	10.1038/s41437-021-00428-7 (Xia et al. 2021)	NCBI
+MN200846.1	CDY224	MN200846.1 | CDY224 | Bos taurus (Clade T) | China	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		China	10.3390/ani9090641 (Xia et al. 2019)	NCBI
+MT576842.1	YB4	MT576842.1 | YB4 | Bos taurus (Clade T) | China	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		China	10.3390/ani9090641 (Xia et al. 2019)	NCBI
+EU177849.1	GR316	EU177849.1 | GR316 | Bos taurus (Clade T) | Greece	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		Greece	10.1016/j.cub.2008.01.019 (Achilli et al. 2008)	NCBI
+EU177863.1	Bos36	EU177863.1 | Bos36 | Bos taurus (Clade T) | Italy	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		Italy	10.1016/j.cub.2008.01.019 (Achilli et al. 2008)	NCBI
+MZ901743.1	SKB_2	MZ901743.1 | SKB_2 | Bos taurus (Clade T) | Albania	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade T		Albania	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+MZ901639.1	CGKO_5	MZ901639.1 | CGKO_5 | Bos taurus (Clade Q) | Greece	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Greece	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+MZ901648.1	CGSP_10	MZ901648.1 | CGSP_10 | Bos taurus (Clade Q) | Greece	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Greece	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+HQ184039.1	Chi466	HQ184039.1 | Chi466 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
+HQ184038.1	Cab1	HQ184038.1 | Cab1 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
+HQ184030.1	Chi467	HQ184030.1 | Chi467 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
+MZ901652.1	CGSR_12	MZ901652.1 | CGSR_12 | Bos taurus (Clade Q) | Greece	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Greece	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+HQ184034.1	Rom534	HQ184034.1 | Rom534 | Bos taurus (Clade Q) | Italy	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade Q		Italy	10.1371/journal.pone.0015760 (Bonfiglio et al. 2010)	NCBI
+GU985279.1	CPC98	GU985279.1 | CPC98 | Bos primigenius (Clade P) | Carsington Pasture Cave, England, ~6ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P	~6ky	Carsington Pasture Cave, England	10.1371/journal.pone.0009255 (Edwards et al. 2010)	NCBI
+NC_013996.1		NC_013996.1 | Bos primigenius (Clade P)~6ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P	~6ky		10.1371/journal.pone.0009255 (Edwards et al. 2010)	NCBI
+MZ901404.1	CAM_21	MZ901404.1 | CAM_21 | Bos taurus (Clade P) | Austria	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P		Austria	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+MZ901405.1	CAM_22	MZ901405.1 | CAM_22 | Bos taurus (Clade P) | Austria	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P		Austria	10.1111/eva.13315 (Cubric-Curic et al. 2021)	NCBI
+MF169211.1	Horn-10537	MF169211.1 | Horn-10537 | Bos primigenius (Clade P) | Denmark, ~0.5ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P	~0.5ky	Denmark	10.1016/j.jas.2018.09.001 (Bro-Jørgensen et al. 2018)	NCBI
+MF169212.1	Horn-10543	MF169212.1 | Horn-10543 | Bos primigenius (Clade P) | Denmark, ~0.5ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P	~0.5ky	Denmark	10.1016/j.jas.2018.09.001 (Bro-Jørgensen et al. 2018)	NCBI
+JQ437479.1		JQ437479.1 | Bos primigenius (Clade P) | Poland, ~1.5ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P	~1.5ky	Poland	unpublished	NCBI
+MF169213.1	Horn-CMLIX	MF169213.1 | Horn-CMLIX | Bos primigenius (Clade P) | Denmark, ~0.5ky	Bos_Bison	Bos primigenius/taurus		Clade TPQ	Clade P	~0.5ky	Denmark	10.1016/j.jas.2018.09.001 (Bro-Jørgensen et al. 2018)	NCBI
 OQ160844.1	HH03C	OQ160844.1 | HH03C | Bos primigenius (Clade C) | China, ~4.5ky	Bos_Bison	Bos primigenius/taurus		Clade C		~4.5ky	China	10.1016/j.jasrep.2023.104136 (Zhang et al. 2023)	NCBI
 OQ160855.1	HH16C	OQ160855.1 | HH16C | Bos primigenius (Clade C) | China, ~4ky	Bos_Bison	Bos primigenius/taurus		Clade C		~4ky	China	10.1016/j.jasrep.2023.104136 (Zhang et al. 2023)	NCBI
 OQ160842.1	HH01C	OQ160842.1 | HH01C | Bos primigenius (Clade C) | China, ~4.5ky	Bos_Bison	Bos primigenius/taurus		Clade C		~4.5ky	China	10.1016/j.jasrep.2023.104136 (Zhang et al. 2023)	NCBI
@@ -242,8 +242,8 @@ HM236178.1		HM236178.1 | Ovis aries (C) | Turkey	Capra_Ovis	Ovis aries		C			Turk
 HE577850.1		HE577850.1 | Ovis aries (C) | Israel	Capra_Ovis	Ovis aries		C			Israel	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	NCBI
 aCC_830_aGEO13-GEO		aCC_830_aGEO13-GEO | Ovis aries (C) | Georgia, ~0.5ky	Capra_Ovis	Ovis aries		C		~0.5ky	Georgia	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	Download
 HM236183.1		HM236183.1 | Ovis aries (E) | Turkey	Capra_Ovis	Ovis aries		E			Turkey	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	NCBI
-mOO_0_OGM15-IRN		mOO_0_OGM15-IRN | Ovis gmelini (G) | Iran	Capra_Ovis	Ovis gmelini		G			Iran	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	Download
-aKT_10730_aKORT1-TUR		aKT_10730_aKORT1-TUR | Ovis gmelini (R) | Turkey, ~11ky	Capra_Ovis	Ovis gmelini		R		~11ky	Turkey	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	Download
+mOO_0_OGM15-IRN		mOO_0_OGM15-IRN | Ovis gmelini (G) | Iran	Capra_Ovis	Ovis gmelini			G		Iran	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	Download
+aKT_10730_aKORT1-TUR		aKT_10730_aKORT1-TUR | Ovis gmelini (R) | Turkey, ~11ky	Capra_Ovis	Ovis gmelini			R	~11ky	Turkey	10.1126/sciadv.adj0954 (Sandoval-Castellanos et al. 2024)	Download
 HM236186.1		HM236186.1 | Ovis vignei | Kazakhstan	Capra_Ovis	Ovis vignei					Kazakhstan	10.1038/hdy.2010.122 (Meadows et al. 2011)	NCBI
 NC_026064.1		NC_026064.1 | Ovis vignei	Capra_Ovis	Ovis vignei						10.1093/molbev/msv139  (Lv et al. 2015) 	NCBI
 OZ245309.1		OZ245309.1 | Ovis orientalis | Turkey	Capra_Ovis	Ovis orientalis					Turkey	unpublished	NCBI
@@ -254,17 +254,17 @@ NC_015889.1		NC_015889.1 | Ovis canadensis	Capra_Ovis	Ovis canadensis						10.10
 NC_039432.1		NC_039432.1 | Ovis dalli	Capra_Ovis	Ovis dalli						10.1080/23802359.2018.1535849 (Dotsev et al. 2018)	NCBI
 NC_039431.1		NC_039431.1 | Ovis nivicola	Capra_Ovis	Ovis nivicola						10.1080/23802359.2018.1535849 (Dotsev et al. 2018)	NCBI
 NC_009510.1		NC_009510.1 | Ammotragus lervia		Ammotragus lervia						10.1080/10425170701550599 (Mereu et al. 2008)	NCBI
-NC_020789.1		NC_020789.1 | Rupicapra pyrenaica (mtW)	Capra_Ovis	Rupicapra pyrenaica	parva	mtW				10.1007/s00239-009-9208-7 (Hassanin et al. 2009)	NCBI
-MW713525.1	CBWo24	MW713525.1 | CBWo24 | Rupicapra pyrenaica (mtW) | Spain	Capra_Ovis	Rupicapra pyrenaica	parva	mtW			Spain	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
-KJ184173.1		KJ184173.1 | Rupicapra rupicapra (mtC) | Italy	Capra_Ovis	Rupicapra rupicapra		mtC			Italy	10.1016/j.ympev.2014.07.004 (Pérez et al. 2014)	NCBI
-KJ184175.1		KJ184175.1 | Rupicapra rupicapra (mtC) | France	Capra_Ovis	Rupicapra rupicapra		mtC			France	10.1016/j.ympev.2014.07.004 (Pérez et al. 2014)	NCBI
-MW713526.1	CPo06	MW713526.1 | CPo06 | Rupicapra rupicapra (mtE) | Romania	Capra_Ovis	Rupicapra rupicapra	carpatica	mtE			Romania	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
-NC_020633.1		NC_020633.1 | Rupicapra rupicapra (mtE)	Capra_Ovis	Rupicapra rupicapra		mtE	FJ207539			10.1007/s00239-009-9208-7 (Hassanin et al. 2009)	NCBI
-MW713527.1	TAo02	MW713527.1 | TAo02 | Rupicapra rupicapra (mtE) | Poland	Capra_Ovis	Rupicapra rupicapra	tatrica	mtE			Poland	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
-MW713528.1	BAo17	MW713528.1 | BAo17 | Rupicapra rupicapra (mtE) | Serbia	Capra_Ovis	Rupicapra rupicapra	balcanica	mtE			Serbia	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
-MW713529.1	BAo20	MW713529.1 | BAo20 | Rupicapra rupicapra (mtE) | North Macedonia	Capra_Ovis	Rupicapra rupicapra	balcanica	mtE			North Macedonia	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
-MW713530.1	BAo20	MW713530.1 | BAo20 | Rupicapra rupicapra (mtE) | Turkey	Capra_Ovis	Rupicapra rupicapra	asiatica	mtE			Turkey	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
-MW713531.1	CUo05	MW713531.1 | CUo05 | Rupicapra rupicapra (mtE) | Georgia	Capra_Ovis	Rupicapra rupicapra	caucasica	mtE			Georgia	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+NC_020789.1		NC_020789.1 | Rupicapra pyrenaica (mtW)	Capra_Ovis	Rupicapra pyrenaica	parva		mtW			10.1007/s00239-009-9208-7 (Hassanin et al. 2009)	NCBI
+MW713525.1	CBWo24	MW713525.1 | CBWo24 | Rupicapra pyrenaica (mtW) | Spain	Capra_Ovis	Rupicapra pyrenaica	parva		mtW		Spain	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+KJ184173.1		KJ184173.1 | Rupicapra rupicapra (mtC) | Italy	Capra_Ovis	Rupicapra rupicapra			mtC		Italy	10.1016/j.ympev.2014.07.004 (Pérez et al. 2014)	NCBI
+KJ184175.1		KJ184175.1 | Rupicapra rupicapra (mtC) | France	Capra_Ovis	Rupicapra rupicapra			mtC		France	10.1016/j.ympev.2014.07.004 (Pérez et al. 2014)	NCBI
+MW713526.1	CPo06	MW713526.1 | CPo06 | Rupicapra rupicapra (mtE) | Romania	Capra_Ovis	Rupicapra rupicapra	carpatica		mtE		Romania	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+NC_020633.1		NC_020633.1 | Rupicapra rupicapra (mtE)	Capra_Ovis	Rupicapra rupicapra			mtE			10.1007/s00239-009-9208-7 (Hassanin et al. 2009)	NCBI
+MW713527.1	TAo02	MW713527.1 | TAo02 | Rupicapra rupicapra (mtE) | Poland	Capra_Ovis	Rupicapra rupicapra	tatrica		mtE		Poland	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+MW713528.1	BAo17	MW713528.1 | BAo17 | Rupicapra rupicapra (mtE) | Serbia	Capra_Ovis	Rupicapra rupicapra	balcanica		mtE		Serbia	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+MW713529.1	BAo20	MW713529.1 | BAo20 | Rupicapra rupicapra (mtE) | North Macedonia	Capra_Ovis	Rupicapra rupicapra	balcanica		mtE		North Macedonia	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+MW713530.1	BAo20	MW713530.1 | BAo20 | Rupicapra rupicapra (mtE) | Turkey	Capra_Ovis	Rupicapra rupicapra	asiatica		mtE		Turkey	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
+MW713531.1	CUo05	MW713531.1 | CUo05 | Rupicapra rupicapra (mtE) | Georgia	Capra_Ovis	Rupicapra rupicapra	caucasica		mtE		Georgia	10.3390/ani12111430 (Pérez et al. 2022)	NCBI
 NC_020630.1		NC_020630.1 | Oreamnos americanus		Oreamnos americanus						10.1007/s00239-009-9208-7 (Hassanin et al. 2009)	NCBI
 NC_013069.1		NC_013069.1 | Budorcas taxicolor		Budorcas taxicolor						unpublished	NCBI
 NC_043930.1		NC_043930.1 | Budorcas taxicolor		Budorcas taxicolor	taxicolor					10.1016/j.ijbiomac.2019.06.201 (Kumar et al. 2019)	NCBI
